@@ -11,6 +11,55 @@
       "pagina": "/segmentos/casa-e-decoracao"
     },
     {
+      "slug": "pelada-01-como-funciona",
+      "quando": "2026-12-02T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-09-braulino-dostoievski",
+      "quando": "2026-12-02T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-05-andre-esperto",
+      "quando": "2026-12-03T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-04-desculpas-vareta",
+      "quando": "2026-12-03T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-07-gusta-se-deu-10",
+      "quando": "2026-12-03T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-24-assobio-trauma",
+      "quando": "2026-12-03T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-14-tema-do-campeonato",
+      "quando": "2026-12-04T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
       "slug": "reuniao-01-ia-operando-a-loja",
       "quando": "2026-12-04T12:00:00-03:00",
       "destinos": [
@@ -19,11 +68,123 @@
       ]
     },
     {
+      "slug": "pelada-08-alisson-se-deu-2",
+      "quando": "2026-12-04T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-15-outra-fase",
+      "quando": "2026-12-04T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-02-rodrigo-provas-concretas",
+      "quando": "2026-12-05T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-23-familia-acolhedora",
+      "quando": "2026-12-05T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-16-machucado-com-orgulho",
+      "quando": "2026-12-05T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-06-pedro-moura-me-deu-9",
+      "quando": "2026-12-06T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-25-sai-com-consorcio",
+      "quando": "2026-12-06T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-20-planilha-com-ia",
+      "quando": "2026-12-06T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-03-leo-nao-sei",
+      "quando": "2026-12-06T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-13-time-lento",
+      "quando": "2026-12-07T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-27-cavalo-doido",
+      "quando": "2026-12-07T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-10-lucas-coach",
+      "quando": "2026-12-07T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-18-time-dos-joaos",
+      "quando": "2026-12-08T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-11-eu-nunca-ganhei",
+      "quando": "2026-12-08T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
       "slug": "consultoria-10-10-capacidade-de-carga-no-anuncio",
       "quando": "2026-12-08T18:00:00-03:00",
       "destinos": [
         "vitorrgg",
         "youtube-vitorrgg"
+      ]
+    },
+    {
+      "slug": "pelada-12-nota-1-pro-braulino",
+      "quando": "2026-12-08T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-17-time-nomes-pequenos",
+      "quando": "2026-12-09T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
       ]
     },
     {
@@ -37,11 +198,74 @@
       "pagina": "/ecommerce-com-assinatura"
     },
     {
+      "slug": "pelada-28-excesso-de-vontade",
+      "quando": "2026-12-09T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-19-braulino-agrega",
+      "quando": "2026-12-09T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-22-ia-vai-cortar",
+      "quando": "2026-12-09T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-30-mindset-e-cabelo",
+      "quando": "2026-12-10T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-26-mal-necessario",
+      "quando": "2026-12-10T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-31-receber-feedback",
+      "quando": "2026-12-10T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-32-braulino-de-varias-fases",
+      "quando": "2026-12-11T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
       "slug": "conector-06-kits-compre-junto",
       "quando": "2026-12-11T12:00:00-03:00",
       "destinos": [
         "instagram",
         "youtube"
+      ]
+    },
+    {
+      "slug": "pelada-33-pix-de-mil-reais",
+      "quando": "2026-12-11T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-29-corro-por-voce",
+      "quando": "2026-12-11T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
       ]
     },
     {
