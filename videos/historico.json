@@ -477,6 +477,21 @@
         }
       },
       "publicadoEm": "2026-12-02T16:54:06.765Z"
+    },
+    {
+      "slug": "pelada-34-rubens-guerrilheiro",
+      "quando": "2026-12-02T15:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18107507258456660",
+          "link": "https://www.instagram.com/reel/DgdJ7gpB9KL/",
+          "em": "2026-12-02T18:05:18.019Z"
+        }
+      },
+      "publicadoEm": "2026-12-02T18:05:18.020Z"
     }
   ]
 }
