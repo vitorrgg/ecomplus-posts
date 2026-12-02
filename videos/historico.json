@@ -462,6 +462,21 @@
         }
       },
       "publicadoEm": "2026-12-02T08:51:23.838Z"
+    },
+    {
+      "slug": "pelada-21-fundacao-da-pelada",
+      "quando": "2026-12-02T13:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18199629748393170",
+          "link": "https://www.instagram.com/reel/DgdB08hghNd/",
+          "em": "2026-12-02T16:54:06.764Z"
+        }
+      },
+      "publicadoEm": "2026-12-02T16:54:06.765Z"
     }
   ]
 }
