@@ -106,7 +106,7 @@ O Instagram usa os segredos da rotina de carrosséis (`IG_USER_ID` e `IG_ACCESS_
 
 ### @peladalendaria
 
-Destino `peladalendaria` na fila: publica o Reel no @peladalendaria com a `legenda.txt` da pasta.
+Destino `peladalendaria` na fila: publica o Reel no @peladalendaria com a `legenda.txt` da pasta. Não avisa no #conteudo do Slack (`SEM_SLACK` no `publicar.mjs`): é perfil pessoal.
 Como o @vitorrgg, entra pelo **login do Instagram** no app *ecomplus-posts* (ID 1712440173840170),
 sem Página do Facebook. Para ligar a conta, uma vez:
 

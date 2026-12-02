@@ -176,6 +176,9 @@ function proximo(fila, agora = new Date()) {
     && (!p.quando || new Date(p.quando) <= agora) && acionaveis(p).length);
 }
 
+// destinos pessoais que não são anunciados no #conteudo da empresa
+const SEM_SLACK = new Set(['peladalendaria']);
+
 async function avisarSlack(texto) {
   const { SLACK_BOT_TOKEN: token, SLACK_CHANNEL_CONTEUDO: channel } = process.env;
   if (!token || !channel) return;
@@ -240,7 +243,7 @@ if (ehMain) {
 
   // só o que saiu nesta rodada: um destino que falhou é tentado de novo a cada hora, e os que
   // já tinham saído não devem ser anunciados outra vez no #conteudo
-  const links = novos.map((d) => `${d}: ${item.feito[d].link ?? item.feito[d].id}`).join(' · ');
+  const links = novos.filter((d) => !SEM_SLACK.has(d)).map((d) => `${d}: ${item.feito[d].link ?? item.feito[d].id}`).join(' · ');
   if (links) await avisarSlack(`:clapper: Vídeo publicado: *${item.slug}*\n${links}`);
   if (falhou || !Object.keys(item.feito).length) process.exit(1);
 }
