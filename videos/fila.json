@@ -11,6 +11,13 @@
       "pagina": "/segmentos/casa-e-decoracao"
     },
     {
+      "slug": "pelada-21-fundacao-da-pelada",
+      "quando": "2026-12-02T13:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
       "slug": "reuniao-01-ia-operando-a-loja",
       "quando": "2026-12-04T12:00:00-03:00",
       "destinos": [
