@@ -25,6 +25,8 @@
 //   IG_GRAPH_HOST, IG_GRAPH_VERSION  graph.facebook.com e v21.0 por padrão
 //   IG_VITORRGG_USER_ID, IG_VITORRGG_ACCESS_TOKEN  o @vitorrgg, pelo login do Instagram
 //                (graph.instagram.com); destino "vitorrgg" na fila
+//   IG_PELADALENDARIA_USER_ID, IG_PELADALENDARIA_ACCESS_TOKEN  o @peladalendaria, também pelo
+//                login do Instagram; destino "peladalendaria" na fila (usa a legenda.txt)
 //   YT_CLIENT_ID, YT_CLIENT_SECRET  cliente OAuth do projeto ecomplus-site, comum aos dois canais
 //   YT_REFRESH_TOKEN  canal da e-com.plus (escopo youtube.upload); destino "youtube" na fila
 //   YT_VITORRGG_REFRESH_TOKEN  canal pessoal do Vitor; destino "youtube-vitorrgg" na fila.
@@ -69,6 +71,7 @@ function arquivosDo(slug) {
 const CONTAS = {
   instagram: () => ({ host: process.env.IG_GRAPH_HOST || 'graph.facebook.com', usuario: process.env.IG_USER_ID, token: process.env.IG_ACCESS_TOKEN, legenda: 'legenda' }),
   vitorrgg: () => ({ host: 'graph.instagram.com', usuario: process.env.IG_VITORRGG_USER_ID, token: process.env.IG_VITORRGG_ACCESS_TOKEN, legenda: 'legendaVitorrgg' }),
+  peladalendaria: () => ({ host: 'graph.instagram.com', usuario: process.env.IG_PELADALENDARIA_USER_ID, token: process.env.IG_PELADALENDARIA_ACCESS_TOKEN, legenda: 'legenda' }),
 };
 
 async function graph(caminho, { method = 'GET', params = {}, token, host }) {
@@ -150,6 +153,7 @@ async function publicarYoutube(a, canal) {
 const DESTINOS = {
   instagram: (a) => publicarReel(a, 'instagram'),
   vitorrgg: (a) => publicarReel(a, 'vitorrgg'),
+  peladalendaria: (a) => publicarReel(a, 'peladalendaria'),
   youtube: (a) => publicarYoutube(a, 'youtube'),
   'youtube-vitorrgg': (a) => publicarYoutube(a, 'youtube-vitorrgg'),
 };
@@ -159,6 +163,7 @@ const temYoutube = (canal) => Boolean(process.env.YT_CLIENT_ID && process.env.YT
 const temCredencial = {
   instagram: () => Boolean(process.env.IG_ACCESS_TOKEN && process.env.IG_USER_ID),
   vitorrgg: () => Boolean(process.env.IG_VITORRGG_ACCESS_TOKEN && process.env.IG_VITORRGG_USER_ID),
+  peladalendaria: () => Boolean(process.env.IG_PELADALENDARIA_ACCESS_TOKEN && process.env.IG_PELADALENDARIA_USER_ID),
   youtube: () => temYoutube('youtube'),
   'youtube-vitorrgg': () => temYoutube('youtube-vitorrgg'),
 };

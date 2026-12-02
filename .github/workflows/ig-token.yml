@@ -1,4 +1,4 @@
-# Contas do Instagram ligadas pelo "login do Instagram" (hoje o @vitorrgg) têm token de 60
+# Contas do Instagram ligadas pelo "login do Instagram" (o @vitorrgg e o @peladalendaria) têm token de 60
 # dias, renovável pela API. Toda segunda este workflow confere o token e renova, gravando o
 # novo no secret. Se algo falhar, avisa no #conteudo. Também dá para rodar na mão
 # (Actions → Run workflow), só para conferir ou para renovar.
@@ -37,3 +37,24 @@ jobs:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_CHANNEL_CONTEUDO: ${{ vars.SLACK_CHANNEL_CONTEUDO }}
         run: node scripts/instagram/token.mjs "${{ github.event.inputs.acao || 'renovar' }}" --conta vitorrgg
+
+  peladalendaria:
+    runs-on: ubuntu-latest
+    # sem o token ainda cadastrado, o job só pula
+    if: ${{ vars.IG_PELADALENDARIA_TOKEN_GERADO_EM != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Token do @peladalendaria
+        env:
+          IG_PELADALENDARIA_ACCESS_TOKEN: ${{ secrets.IG_PELADALENDARIA_ACCESS_TOKEN }}
+          IG_PELADALENDARIA_USER_ID: ${{ secrets.IG_PELADALENDARIA_USER_ID }}
+          IG_PELADALENDARIA_TOKEN_GERADO_EM: ${{ vars.IG_PELADALENDARIA_TOKEN_GERADO_EM }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_CONTEUDO: ${{ vars.SLACK_CHANNEL_CONTEUDO }}
+        run: node scripts/instagram/token.mjs "${{ github.event.inputs.acao || 'renovar' }}" --conta peladalendaria

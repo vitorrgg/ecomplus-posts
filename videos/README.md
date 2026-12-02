@@ -24,7 +24,7 @@ A fila de vídeos orgânicos. Cada vídeo sai como **Reel no Instagram** (@ecomp
    ```
 
    - `quando` é opcional: sem ele, sai na próxima hora cheia.
-   - `destinos` também é opcional: sem ele, vai para `instagram` (@ecomplus.io) e `youtube`. O `vitorrgg` publica o Reel no seu Instagram pessoal e o `youtube-vitorrgg`, o Short no seu canal pessoal do YouTube; para os dois, um `legenda-vitorrgg.txt` na pasta troca a legenda (em primeira pessoa), e sem ele vale a `legenda.txt`.
+   - `destinos` também é opcional: sem ele, vai para `instagram` (@ecomplus.io) e `youtube`. O `peladalendaria` publica o Reel no @peladalendaria. O `vitorrgg` publica o Reel no seu Instagram pessoal e o `youtube-vitorrgg`, o Short no seu canal pessoal do YouTube; para os dois, um `legenda-vitorrgg.txt` na pasta troca a legenda (em primeira pessoa), e sem ele vale a `legenda.txt`.
    - Com `"aprovado": false`, o item fica parado.
 3. Faça o commit e o push na `master`. O workflow `videos-publicar.yml` roda de hora em hora e publica um vídeo por vez.
 
@@ -103,6 +103,31 @@ GitHub), com o comando do `ffmpeg` para reduzir.
 
 O Instagram usa os segredos da rotina de carrosséis (`IG_USER_ID` e `IG_ACCESS_TOKEN`) e, no
 @vitorrgg, `IG_VITORRGG_USER_ID` e `IG_VITORRGG_ACCESS_TOKEN`.
+
+### @peladalendaria
+
+Destino `peladalendaria` na fila: publica o Reel no @peladalendaria com a `legenda.txt` da pasta.
+Como o @vitorrgg, entra pelo **login do Instagram** no app *ecomplus-posts* (ID 1712440173840170),
+sem Página do Facebook. Para ligar a conta, uma vez:
+
+1. No app do Instagram, o @peladalendaria precisa ser conta **profissional** (Criador de conteúdo ou
+   Empresa): Configurações → Tipo de conta e ferramentas.
+2. developers.facebook.com → app *ecomplus-posts* → Funções do app → Testadores do Instagram →
+   adicionar `peladalendaria`. No Instagram do @peladalendaria: Configurações → Apps e sites →
+   Convites de testador → aceitar.
+3. Casos de uso → API do Instagram com login do Instagram → Gerar token de acesso → entrar como
+   @peladalendaria (permissões `instagram_business_basic` e `instagram_business_content_publish`).
+4. Grave no repo: secrets `IG_PELADALENDARIA_ACCESS_TOKEN` (o token) e `IG_PELADALENDARIA_USER_ID`
+   (o `user_id` que `node scripts/instagram/token.mjs verificar --conta peladalendaria` mostra), e a
+   variable `IG_PELADALENDARIA_TOKEN_GERADO_EM` com a data (AAAA-MM-DD). Com a variable, o
+   `ig-token.yml` passa a renovar esse token toda segunda, como faz com o do @vitorrgg.
+
+Enquanto o token não existe, os itens do @peladalendaria ficam pendentes sem travar a fila. Quando
+ele chegar, os que já passaram do horário saem um por rodada (de hora em hora), em ordem.
+
+Os cortes do bate-papo de sorteio do campeonato saem de `~/video-treatment/work/pelada`
+(`render_pelada.py`, recorte seguindo quem fala); as pastas `pelada-*` e os itens da fila são
+gerados pelo `fila_pelada.py` de lá.
 
 ### YouTube
 
