@@ -440,6 +440,28 @@
         }
       },
       "publicadoEm": "2026-11-27T18:52:38.736Z"
+    },
+    {
+      "slug": "consultoria-09-09-mercado-livre-gosta-de-agilidade",
+      "quando": "2026-12-01T18:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18343221673263273",
+          "link": "https://www.instagram.com/reel/DgcKnQLKPi8/",
+          "em": "2026-12-02T08:51:22.355Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "wGK4nJgI_q8",
+          "link": "https://youtube.com/shorts/wGK4nJgI_q8",
+          "privacidade": "public",
+          "em": "2026-12-02T08:51:23.837Z"
+        }
+      },
+      "publicadoEm": "2026-12-02T08:51:23.838Z"
     }
   ]
 }
