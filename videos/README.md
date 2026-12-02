@@ -26,7 +26,7 @@ A fila de vídeos orgânicos. Cada vídeo sai como **Reel no Instagram** (@ecomp
    - `quando` é opcional: sem ele, sai na próxima hora cheia.
    - `destinos` também é opcional: sem ele, vai para `instagram` (@ecomplus.io) e `youtube`. O `peladalendaria` publica o Reel no @peladalendaria. O `vitorrgg` publica o Reel no seu Instagram pessoal e o `youtube-vitorrgg`, o Short no seu canal pessoal do YouTube; para os dois, um `legenda-vitorrgg.txt` na pasta troca a legenda (em primeira pessoa), e sem ele vale a `legenda.txt`.
    - Com `"aprovado": false`, o item fica parado.
-3. Faça o commit e o push na `master`. O workflow `videos-publicar.yml` roda de hora em hora e publica um vídeo por vez.
+3. Faça o commit e o push na `master`. O workflow `videos-publicar.yml` publica um vídeo por vez. Quem o dispara na hora certa é o `videos-relogio.yml`, que confere a fila a cada 5 min (o cron de hora em hora do próprio `videos-publicar` atrasa até ~8 h no GitHub e fica só de reserva).
 
 Para testar sem publicar: Actions → *Vídeos — publicar Reels e Shorts* → *Run workflow*, com *dry run* marcado. Pelo terminal:
 

@@ -1,0 +1,65 @@
+# Relógio da fila de vídeos (videos/fila.json).
+#
+# O cron do videos-publicar ('7 * * * *') atrasa e pula muito neste repo: em nov–dez/2026 ele
+# rodou só a cada ~8 h, e um vídeo marcado para 12h saía às 20h. Este job fica de pé por quase
+# 6 h, confere a fila a cada 5 min e dispara o videos-publicar assim que algum item chega no
+# horário. No fim, dispara a si mesmo (workflow_dispatch feito com o GITHUB_TOKEN cria run novo),
+# então a corrente não depende do cron. O cron daqui só religa a corrente se ela cair.
+#
+# Para parar: desative este workflow na aba Actions (cancelar o run em andamento também quebra
+# a corrente, mas o cron religa em até 6 h).
+name: Vídeos — relógio da fila
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: videos-relogio
+  cancel-in-progress: false
+
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Vigiar a fila
+        run: |
+          fim=$(( $(date +%s) + 340 * 60 ))
+          ultimo=""; ultimo_t=0
+          while [ "$(date +%s)" -lt "$fim" ]; do
+            # slugs que já chegaram no horário (mesma regra do proximo() do publicar.mjs)
+            vencidos=$(gh api "repos/$REPO/contents/videos/fila.json?ref=master" \
+                -H 'Accept: application/vnd.github.raw' 2>/dev/null | node -e '
+              let s = ""; process.stdin.on("data", (d) => { s += d; }).on("end", () => {
+                try {
+                  const agora = new Date();
+                  const v = JSON.parse(s).pendentes.filter((p) => p.aprovado !== false
+                    && (!p.quando || new Date(p.quando) <= agora)).map((p) => p.slug);
+                  console.log(v.join(" "));
+                } catch { console.log(""); }
+              });') || vencidos=""
+            agora=$(date +%s)
+            ocupado=$(gh run list -R "$REPO" -w videos-publicar.yml -L 5 --json status \
+              -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo 1)
+            # o mesmo conjunto ainda vencido depois de um disparo = falhou ou não tem destino
+            # acionável; espera 30 min antes de tentar de novo, para não disparar a cada 5 min
+            if [ -n "$vencidos" ] && [ "$ocupado" = "0" ] \
+               && { [ "$vencidos" != "$ultimo" ] || [ $(( agora - ultimo_t )) -ge 1800 ]; }; then
+              echo "$(date -u +%FT%TZ) na hora: $vencidos -> disparando videos-publicar"
+              gh workflow run videos-publicar.yml -R "$REPO" --ref master && { ultimo="$vencidos"; ultimo_t=$agora; }
+            fi
+            sleep 300
+          done
+
+      - name: Passar o bastão
+        if: ${{ !cancelled() }}
+        run: gh workflow run videos-relogio.yml -R "$REPO" --ref master

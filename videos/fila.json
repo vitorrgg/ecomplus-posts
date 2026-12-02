@@ -11,6 +11,13 @@
       "pagina": "/segmentos/casa-e-decoracao"
     },
     {
+      "slug": "pelada-34-rubens-guerrilheiro",
+      "quando": "2026-12-02T15:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
       "slug": "pelada-01-como-funciona",
       "quando": "2026-12-02T17:00:00-03:00",
       "destinos": [
@@ -110,7 +117,7 @@
       ]
     },
     {
-      "slug": "pelada-25-sai-com-consorcio",
+      "slug": "pelada-35-gui-drogas",
       "quando": "2026-12-06T14:00:00-03:00",
       "destinos": [
         "peladalendaria"
