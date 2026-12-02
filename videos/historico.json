@@ -492,6 +492,24 @@
         }
       },
       "publicadoEm": "2026-12-02T18:05:18.020Z"
+    },
+    {
+      "slug": "motion-segmentos-casa-e-decoracao",
+      "quando": "2026-12-02T12:00:00-03:00",
+      "destinos": [
+        "instagram"
+      ],
+      "titulo": "Ninguém quer uma cadeira",
+      "resumo": "Casa e decoração: demo do tema Morada",
+      "pagina": "/segmentos/casa-e-decoracao",
+      "feito": {
+        "instagram": {
+          "id": "18030899285869388",
+          "link": "https://www.instagram.com/reel/DgdKKjLAuQS/",
+          "em": "2026-12-02T18:06:43.011Z"
+        }
+      },
+      "publicadoEm": "2026-12-02T18:06:43.011Z"
     }
   ]
 }
