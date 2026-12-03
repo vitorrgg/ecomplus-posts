@@ -555,6 +555,21 @@
         }
       },
       "publicadoEm": "2026-12-03T14:02:21.544Z"
+    },
+    {
+      "slug": "pelada-04-desculpas-vareta",
+      "quando": "2026-12-03T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17947405764399365",
+          "link": "https://www.instagram.com/reel/DgfnnhWiJaA/",
+          "em": "2026-12-03T17:02:51.265Z"
+        }
+      },
+      "publicadoEm": "2026-12-03T17:02:51.266Z"
     }
   ]
 }
