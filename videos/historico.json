@@ -570,6 +570,21 @@
         }
       },
       "publicadoEm": "2026-12-03T17:02:51.266Z"
+    },
+    {
+      "slug": "pelada-07-gusta-se-deu-10",
+      "quando": "2026-12-03T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17916357879489255",
+          "link": "https://www.instagram.com/reel/Dgf8Ul2B_dk/",
+          "em": "2026-12-03T20:03:47.699Z"
+        }
+      },
+      "publicadoEm": "2026-12-03T20:03:47.700Z"
     }
   ]
 }
