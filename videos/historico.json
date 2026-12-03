@@ -585,6 +585,21 @@
         }
       },
       "publicadoEm": "2026-12-03T20:03:47.700Z"
+    },
+    {
+      "slug": "pelada-24-assobio-trauma",
+      "quando": "2026-12-03T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17973977301462214",
+          "link": "https://www.instagram.com/reel/DggQ_7kBoND/",
+          "em": "2026-12-03T23:04:18.904Z"
+        }
+      },
+      "publicadoEm": "2026-12-03T23:04:18.904Z"
     }
   ]
 }
