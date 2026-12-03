@@ -540,6 +540,21 @@
         }
       },
       "publicadoEm": "2026-12-02T23:03:49.118Z"
+    },
+    {
+      "slug": "pelada-05-andre-esperto",
+      "quando": "2026-12-03T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18349474342286946",
+          "link": "https://www.instagram.com/reel/DgfS9KZx2To/",
+          "em": "2026-12-03T14:02:21.543Z"
+        }
+      },
+      "publicadoEm": "2026-12-03T14:02:21.544Z"
     }
   ]
 }
