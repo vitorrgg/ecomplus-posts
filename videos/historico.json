@@ -615,6 +615,28 @@
         }
       },
       "publicadoEm": "2026-12-04T14:03:17.535Z"
+    },
+    {
+      "slug": "reuniao-01-ia-operando-a-loja",
+      "quando": "2026-12-04T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ],
+      "feito": {
+        "instagram": {
+          "id": "17891800431688573",
+          "link": "https://www.instagram.com/reel/Dgh-uxHz5VZ/",
+          "em": "2026-12-04T15:03:17.232Z"
+        },
+        "youtube": {
+          "id": "uD3mrLacRFg",
+          "link": "https://youtube.com/shorts/uD3mrLacRFg",
+          "privacidade": "public",
+          "em": "2026-12-04T15:03:19.553Z"
+        }
+      },
+      "publicadoEm": "2026-12-04T15:03:19.554Z"
     }
   ]
 }
