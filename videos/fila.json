@@ -1,13 +1,6 @@
 {
   "pendentes": [
     {
-      "slug": "pelada-15-outra-fase",
-      "quando": "2026-12-04T20:00:00-03:00",
-      "destinos": [
-        "peladalendaria"
-      ]
-    },
-    {
       "slug": "pelada-02-rodrigo-provas-concretas",
       "quando": "2026-12-05T11:00:00-03:00",
       "destinos": [

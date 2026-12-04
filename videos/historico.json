@@ -652,6 +652,21 @@
         }
       },
       "publicadoEm": "2026-12-04T20:03:36.850Z"
+    },
+    {
+      "slug": "pelada-15-outra-fase",
+      "quando": "2026-12-04T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18088638860343531",
+          "link": "https://www.instagram.com/reel/Dgi14kChQRo/",
+          "em": "2026-12-04T23:05:03.252Z"
+        }
+      },
+      "publicadoEm": "2026-12-04T23:05:03.252Z"
     }
   ]
 }
