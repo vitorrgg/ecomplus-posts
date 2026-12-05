@@ -682,6 +682,21 @@
         }
       },
       "publicadoEm": "2026-12-05T14:03:21.036Z"
+    },
+    {
+      "slug": "pelada-23-familia-acolhedora",
+      "quando": "2026-12-05T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18121360891820166",
+          "link": "https://www.instagram.com/reel/DglF54IB7c5/",
+          "em": "2026-12-05T20:03:26.132Z"
+        }
+      },
+      "publicadoEm": "2026-12-05T20:03:26.133Z"
     }
   ]
 }
