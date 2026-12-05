@@ -697,6 +697,21 @@
         }
       },
       "publicadoEm": "2026-12-05T20:03:26.133Z"
+    },
+    {
+      "slug": "pelada-16-machucado-com-orgulho",
+      "quando": "2026-12-05T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17999895399022979",
+          "link": "https://www.instagram.com/reel/Dglaj1Rxi10/",
+          "em": "2026-12-05T23:04:13.547Z"
+        }
+      },
+      "publicadoEm": "2026-12-05T23:04:13.548Z"
     }
   ]
 }
