@@ -742,6 +742,21 @@
         }
       },
       "publicadoEm": "2026-12-06T17:03:11.783Z"
+    },
+    {
+      "slug": "pelada-20-planilha-com-ia",
+      "quando": "2026-12-06T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18121642955103394",
+          "link": "https://www.instagram.com/reel/DgnrP6VIdwv/",
+          "em": "2026-12-06T20:08:52.666Z"
+        }
+      },
+      "publicadoEm": "2026-12-06T20:08:52.667Z"
     }
   ]
 }
