@@ -727,6 +727,21 @@
         }
       },
       "publicadoEm": "2026-12-06T14:02:17.268Z"
+    },
+    {
+      "slug": "pelada-35-gui-drogas",
+      "quando": "2026-12-06T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17902038453611418",
+          "link": "https://www.instagram.com/reel/DgnV9wnRvwb/",
+          "em": "2026-12-06T17:03:11.783Z"
+        }
+      },
+      "publicadoEm": "2026-12-06T17:03:11.783Z"
     }
   ]
 }
