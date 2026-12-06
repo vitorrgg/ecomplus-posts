@@ -712,6 +712,21 @@
         }
       },
       "publicadoEm": "2026-12-05T23:04:13.548Z"
+    },
+    {
+      "slug": "pelada-06-pedro-moura-me-deu-9",
+      "quando": "2026-12-06T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18135816700744718",
+          "link": "https://www.instagram.com/reel/DgnBWbKBX-4/",
+          "em": "2026-12-06T14:02:17.267Z"
+        }
+      },
+      "publicadoEm": "2026-12-06T14:02:17.268Z"
     }
   ]
 }
