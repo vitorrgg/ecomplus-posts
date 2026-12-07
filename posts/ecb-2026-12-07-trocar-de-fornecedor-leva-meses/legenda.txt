@@ -1,0 +1,7 @@
+Segundo a Futurum Custom Research, mover uma carga de trabalho crítica para fora de um provedor de nuvem leva em média 21 semanas. A sua loja é uma carga dessas, pois nela moram a vitrine, o checkout, os pedidos e o histórico de quem já comprou de você. O custo dessa dependência não aparece em nenhuma fatura, e sim nas mudanças que você deixa de fazer porque dependem de abrir um chamado e esperar. Acreditamos que soberania, para quem tem loja, é uma pergunta simples, pois ou você muda a sua loja hoje, ou alguém decide por você quando isso acontece.
+
+Na e-com.plus o storefront é código do lojista, versionado no Git, com API aberta e o checkout dentro da própria loja.
+
+Quanto tempo passa, na sua operação, entre pedir uma mudança na loja e ver ela no ar?
+
+#ecommerce #d2c #lojavirtual #headless #soberaniadigital #tecnologia #ecomplus

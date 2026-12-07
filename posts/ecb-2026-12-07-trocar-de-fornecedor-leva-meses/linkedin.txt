@@ -1,0 +1,22 @@
+Se você não consegue mudar a sua própria loja esta semana, ela não é tão sua quanto parece.
+
+Segundo a Futurum Custom Research, mover uma carga de trabalho crítica para fora de um provedor de nuvem leva em média 21 semanas, quase cinco meses entre a decisão e a conclusão. O mesmo estudo mostra que apenas 2,9% das organizações, no mundo, reúnem as quatro capacidades necessárias para reagir a uma interrupção severa de fornecedor.
+
+A sua loja é uma carga crítica dessas, pois nela moram a vitrine, o checkout, os pedidos e o histórico de quem já comprou de você. Por isso vale fazer ao seu fornecedor as mesmas perguntas que uma área de tecnologia faria:
+
+• existe um plano escrito e já testado para o dia em que o serviço cair;
+• você sabe o que fazer se um componente de código aberto da loja perder suporte;
+• alguém avalia o risco de cada fornecedor que entra na operação;
+• dá para mover a loja para outro provedor em até trinta dias.
+
+O custo da dependência não aparece em nenhuma fatura. Ele aparece nas mudanças que você deixa de fazer, porque dependem de abrir um chamado e esperar a fila de quem atende. Cada teste de checkout que não acontece é conversão que você não melhorou neste mês, e conversão é uma das três formas que uma loja tem de crescer.
+
+Aqui na e-com.plus o storefront é código do lojista, versionado no Git, então a vitrine e o checkout são telas da loja e não do fornecedor. A API é aberta, o construtor de páginas publica mudança sem chamado e a API de analytics devolve os dados da operação sem export.
+
+Acredito que soberania, para quem tem loja, é uma pergunta bem simples. Ou você muda a sua loja hoje, ou alguém decide por você quando isso vai acontecer.
+
+Uma ação para esta semana: escolha uma mudança pequena na loja, peça e cronometre quanto tempo leva entre o pedido e o ar.
+
+Na sua operação, quanto tempo passa entre decidir uma mudança na loja e ela estar no ar?
+
+#ecommerce #d2c #headless
