@@ -802,6 +802,21 @@
         }
       },
       "publicadoEm": "2026-12-07T20:03:56.973Z"
+    },
+    {
+      "slug": "pelada-10-lucas-coach",
+      "quando": "2026-12-07T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18136973092774852",
+          "link": "https://www.instagram.com/reel/DgqkMN_pyiC/",
+          "em": "2026-12-07T23:04:32.628Z"
+        }
+      },
+      "publicadoEm": "2026-12-07T23:04:32.629Z"
     }
   ]
 }
