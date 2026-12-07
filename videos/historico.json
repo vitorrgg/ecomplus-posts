@@ -787,6 +787,21 @@
         }
       },
       "publicadoEm": "2026-12-07T14:02:25.119Z"
+    },
+    {
+      "slug": "pelada-27-cavalo-doido",
+      "quando": "2026-12-07T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18186733006431220",
+          "link": "https://www.instagram.com/reel/DgqPj8_NoY3/",
+          "em": "2026-12-07T20:03:56.973Z"
+        }
+      },
+      "publicadoEm": "2026-12-07T20:03:56.973Z"
     }
   ]
 }
