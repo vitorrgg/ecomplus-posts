@@ -772,6 +772,21 @@
         }
       },
       "publicadoEm": "2026-12-06T23:04:03.622Z"
+    },
+    {
+      "slug": "pelada-13-time-lento",
+      "quando": "2026-12-07T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18125582780061162",
+          "link": "https://www.instagram.com/reel/DgpmJkapSZ1/",
+          "em": "2026-12-07T14:02:25.118Z"
+        }
+      },
+      "publicadoEm": "2026-12-07T14:02:25.119Z"
     }
   ]
 }
