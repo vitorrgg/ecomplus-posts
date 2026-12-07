@@ -1,0 +1,66 @@
+{
+  "fonte": "https://www.ecommercebrasil.com.br/noticias/investimento-em-soberania-digital-cresce-111-na-america-latina-diz-estudo",
+  "slug": "trocar-de-fornecedor-leva-meses",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "análise da semana · dependência",
+      "titulo": "trocar de\nfornecedor\nleva meses",
+      "subtitulo": "Segundo a Futurum Custom Research, tirar uma carga crítica de um provedor leva 21 semanas.",
+      "imagem": "code-screen-macbook.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Sua loja também é carga crítica",
+      "paragrafos": [
+        "Segundo a Futurum Custom Research, mover uma carga de trabalho crítica para fora de um provedor de nuvem leva em média 21 semanas, quase cinco meses entre a decisão e a conclusão.",
+        "A sua loja é uma carga dessas, pois nela moram a vitrine, o checkout, os pedidos e o histórico de quem já comprou de você."
+      ],
+      "tema": "claro",
+      "imagem": null
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quatro perguntas para o seu fornecedor",
+      "itens": [
+        "Existe um plano escrito e já testado para o dia em que o serviço cair",
+        "Você sabe o que fazer se um componente de código aberto da loja perder suporte",
+        "Alguém avalia o risco de cada fornecedor que entra na operação",
+        "Dá para mover a loja para outro provedor em até trinta dias"
+      ],
+      "tema": "escuro",
+      "imagem": null
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Onde a conta aparece",
+      "paragrafos": [
+        "O custo da dependência não aparece em nenhuma fatura, e sim nas mudanças que você deixa de fazer porque dependem de abrir um chamado e esperar.",
+        "Cada teste de checkout que fica na fila do fornecedor é conversão que você não melhorou neste mês."
+      ],
+      "tema": "claro",
+      "imagem": "wireframe-sketch.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Onde fica o código da sua loja",
+      "paragrafos": [
+        "Na e-com.plus o storefront é código seu, versionado no Git, então a vitrine e o checkout são telas da sua loja e não do fornecedor.",
+        "A API é aberta, o construtor de páginas publica mudança sem chamado e a API de analytics devolve os dados da operação sem export."
+      ],
+      "tema": "escuro",
+      "imagem": null
+    },
+    {
+      "tipo": "fechamento",
+      "paragrafos": [
+        "Acreditamos que soberania, para quem tem loja, é uma pergunta simples, pois ou você muda a sua própria loja hoje, ou alguém decide por você quando isso acontece.",
+        "Esta semana, escolha uma mudança pequena na loja, peça e cronometre quanto tempo leva entre o pedido e o ar."
+      ],
+      "tema": "claro",
+      "imagem": null
+    }
+  ],
+  "legenda": "Segundo a Futurum Custom Research, mover uma carga de trabalho crítica para fora de um provedor de nuvem leva em média 21 semanas. A sua loja é uma carga dessas, pois nela moram a vitrine, o checkout, os pedidos e o histórico de quem já comprou de você. O custo dessa dependência não aparece em nenhuma fatura, e sim nas mudanças que você deixa de fazer porque dependem de abrir um chamado e esperar. Acreditamos que soberania, para quem tem loja, é uma pergunta simples, pois ou você muda a sua loja hoje, ou alguém decide por você quando isso acontece.\n\nNa e-com.plus o storefront é código do lojista, versionado no Git, com API aberta e o checkout dentro da própria loja.\n\nQuanto tempo passa, na sua operação, entre pedir uma mudança na loja e ver ela no ar?\n\n#ecommerce #d2c #lojavirtual #headless #soberaniadigital #tecnologia #ecomplus",
+  "linkedin": "Se você não consegue mudar a sua própria loja esta semana, ela não é tão sua quanto parece.\n\nSegundo a Futurum Custom Research, mover uma carga de trabalho crítica para fora de um provedor de nuvem leva em média 21 semanas, quase cinco meses entre a decisão e a conclusão. O mesmo estudo mostra que apenas 2,9% das organizações, no mundo, reúnem as quatro capacidades necessárias para reagir a uma interrupção severa de fornecedor.\n\nA sua loja é uma carga crítica dessas, pois nela moram a vitrine, o checkout, os pedidos e o histórico de quem já comprou de você. Por isso vale fazer ao seu fornecedor as mesmas perguntas que uma área de tecnologia faria:\n\n• existe um plano escrito e já testado para o dia em que o serviço cair;\n• você sabe o que fazer se um componente de código aberto da loja perder suporte;\n• alguém avalia o risco de cada fornecedor que entra na operação;\n• dá para mover a loja para outro provedor em até trinta dias.\n\nO custo da dependência não aparece em nenhuma fatura. Ele aparece nas mudanças que você deixa de fazer, porque dependem de abrir um chamado e esperar a fila de quem atende. Cada teste de checkout que não acontece é conversão que você não melhorou neste mês, e conversão é uma das três formas que uma loja tem de crescer.\n\nAqui na e-com.plus o storefront é código do lojista, versionado no Git, então a vitrine e o checkout são telas da loja e não do fornecedor. A API é aberta, o construtor de páginas publica mudança sem chamado e a API de analytics devolve os dados da operação sem export.\n\nAcredito que soberania, para quem tem loja, é uma pergunta bem simples. Ou você muda a sua loja hoje, ou alguém decide por você quando isso vai acontecer.\n\nUma ação para esta semana: escolha uma mudança pequena na loja, peça e cronometre quanto tempo leva entre o pedido e o ar.\n\nNa sua operação, quanto tempo passa entre decidir uma mudança na loja e ela estar no ar?\n\n#ecommerce #d2c #headless"
+}
