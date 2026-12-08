@@ -817,6 +817,21 @@
         }
       },
       "publicadoEm": "2026-12-07T23:04:32.629Z"
+    },
+    {
+      "slug": "pelada-18-time-dos-joaos",
+      "quando": "2026-12-08T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17891564532492605",
+          "link": "https://www.instagram.com/reel/DgsK_XFhMtz/",
+          "em": "2026-12-08T14:02:31.571Z"
+        }
+      },
+      "publicadoEm": "2026-12-08T14:02:31.572Z"
     }
   ]
 }
