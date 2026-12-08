@@ -847,6 +847,28 @@
         }
       },
       "publicadoEm": "2026-12-08T20:04:47.222Z"
+    },
+    {
+      "slug": "consultoria-10-10-capacidade-de-carga-no-anuncio",
+      "quando": "2026-12-08T18:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18134749270840631",
+          "link": "https://www.instagram.com/reel/Dgs7Q7PTQMW/",
+          "em": "2026-12-08T21:04:41.126Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "mxk5qXkd0zo",
+          "link": "https://youtube.com/shorts/mxk5qXkd0zo",
+          "privacidade": "public",
+          "em": "2026-12-08T21:04:42.855Z"
+        }
+      },
+      "publicadoEm": "2026-12-08T21:04:42.855Z"
     }
   ]
 }
