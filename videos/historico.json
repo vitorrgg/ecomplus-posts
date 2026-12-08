@@ -832,6 +832,21 @@
         }
       },
       "publicadoEm": "2026-12-08T14:02:31.572Z"
+    },
+    {
+      "slug": "pelada-11-eu-nunca-ganhei",
+      "quando": "2026-12-08T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18099024614666820",
+          "link": "https://www.instagram.com/reel/Dgs0bfFOcN9/",
+          "em": "2026-12-08T20:04:47.221Z"
+        }
+      },
+      "publicadoEm": "2026-12-08T20:04:47.222Z"
     }
   ]
 }
