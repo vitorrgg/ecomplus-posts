@@ -869,6 +869,21 @@
         }
       },
       "publicadoEm": "2026-12-08T21:04:42.855Z"
+    },
+    {
+      "slug": "pelada-12-nota-1-pro-braulino",
+      "quando": "2026-12-08T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18029445626866957",
+          "link": "https://www.instagram.com/reel/DgtJErqsbbY/",
+          "em": "2026-12-08T23:05:39.558Z"
+        }
+      },
+      "publicadoEm": "2026-12-08T23:05:39.559Z"
     }
   ]
 }
