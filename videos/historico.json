@@ -947,6 +947,21 @@
         }
       },
       "publicadoEm": "2026-12-09T20:04:45.059Z"
+    },
+    {
+      "slug": "pelada-22-ia-vai-cortar",
+      "quando": "2026-12-09T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17870277363680366",
+          "link": "https://www.instagram.com/reel/Dgvt4Z8P09B/",
+          "em": "2026-12-09T23:05:29.152Z"
+        }
+      },
+      "publicadoEm": "2026-12-09T23:05:29.153Z"
     }
   ]
 }
