@@ -899,6 +899,24 @@
         }
       },
       "publicadoEm": "2026-12-09T14:03:20.386Z"
+    },
+    {
+      "slug": "motion-ecommerce-com-assinatura",
+      "quando": "2026-12-09T12:00:00-03:00",
+      "destinos": [
+        "instagram"
+      ],
+      "titulo": "Seu cliente já ia comprar de novo",
+      "resumo": "Simule a receita de clube de assinatura",
+      "pagina": "/ecommerce-com-assinatura",
+      "feito": {
+        "instagram": {
+          "id": "17948063313093494",
+          "link": "https://www.instagram.com/reel/Dgu2wXkB2Y8/",
+          "em": "2026-12-09T15:03:31.818Z"
+        }
+      },
+      "publicadoEm": "2026-12-09T15:03:31.819Z"
     }
   ]
 }
