@@ -932,6 +932,21 @@
         }
       },
       "publicadoEm": "2026-12-09T17:04:19.536Z"
+    },
+    {
+      "slug": "pelada-19-braulino-agrega",
+      "quando": "2026-12-09T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18021531728972484",
+          "link": "https://www.instagram.com/reel/DgvZM9psied/",
+          "em": "2026-12-09T20:04:45.059Z"
+        }
+      },
+      "publicadoEm": "2026-12-09T20:04:45.059Z"
     }
   ]
 }
