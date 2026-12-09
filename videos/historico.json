@@ -917,6 +917,21 @@
         }
       },
       "publicadoEm": "2026-12-09T15:03:31.819Z"
+    },
+    {
+      "slug": "pelada-28-excesso-de-vontade",
+      "quando": "2026-12-09T14:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18124747679471859",
+          "link": "https://www.instagram.com/reel/DgvEip9CtiN/",
+          "em": "2026-12-09T17:04:19.536Z"
+        }
+      },
+      "publicadoEm": "2026-12-09T17:04:19.536Z"
     }
   ]
 }
