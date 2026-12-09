@@ -884,6 +884,21 @@
         }
       },
       "publicadoEm": "2026-12-08T23:05:39.559Z"
+    },
+    {
+      "slug": "pelada-17-time-nomes-pequenos",
+      "quando": "2026-12-09T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18516709207098189",
+          "link": "https://www.instagram.com/reel/Dguv2IchEFj/",
+          "em": "2026-12-09T14:03:20.385Z"
+        }
+      },
+      "publicadoEm": "2026-12-09T14:03:20.386Z"
     }
   ]
 }
