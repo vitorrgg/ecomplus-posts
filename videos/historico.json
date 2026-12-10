@@ -962,6 +962,21 @@
         }
       },
       "publicadoEm": "2026-12-09T23:05:29.153Z"
+    },
+    {
+      "slug": "pelada-30-mindset-e-cabelo",
+      "quando": "2026-12-10T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17959393020275337",
+          "link": "https://www.instagram.com/reel/DgxUozVxUtG/",
+          "em": "2026-12-10T14:03:15.937Z"
+        }
+      },
+      "publicadoEm": "2026-12-10T14:03:15.937Z"
     }
   ]
 }
