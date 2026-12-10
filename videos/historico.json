@@ -977,6 +977,21 @@
         }
       },
       "publicadoEm": "2026-12-10T14:03:15.937Z"
+    },
+    {
+      "slug": "pelada-26-mal-necessario",
+      "quando": "2026-12-10T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18121762271594451",
+          "link": "https://www.instagram.com/reel/Dgx-AoByVKr/",
+          "em": "2026-12-10T20:04:24.452Z"
+        }
+      },
+      "publicadoEm": "2026-12-10T20:04:24.452Z"
     }
   ]
 }
