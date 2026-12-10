@@ -992,6 +992,21 @@
         }
       },
       "publicadoEm": "2026-12-10T20:04:24.452Z"
+    },
+    {
+      "slug": "pelada-31-receber-feedback",
+      "quando": "2026-12-10T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17953313805429559",
+          "link": "https://www.instagram.com/reel/DgySoxmvF2U/",
+          "em": "2026-12-10T23:04:49.658Z"
+        }
+      },
+      "publicadoEm": "2026-12-10T23:04:49.658Z"
     }
   ]
 }
