@@ -1155,6 +1155,21 @@
         }
       },
       "publicadoEm": "2026-12-11T22:05:36.877Z"
+    },
+    {
+      "slug": "pelada-38-joao-gilberto-em-nova-york",
+      "quando": "2026-12-11T19:30:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18081623549762392",
+          "link": "https://www.instagram.com/reel/Dg0z9VWMdUZ/",
+          "em": "2026-12-11T22:35:04.273Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T22:35:04.274Z"
     }
   ]
 }
