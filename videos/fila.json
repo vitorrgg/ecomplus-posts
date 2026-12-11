@@ -1,10 +1,72 @@
 {
   "pendentes": [
     {
+      "slug": "pelada-36-cinematografia-em-nova-york",
+      "quando": "2026-12-11T17:45:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "pelada-37-tem-jeito-de-jogador",
+      "quando": "2026-12-11T18:30:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ]
+    },
+    {
+      "slug": "cide-03-loja-propria-fica-fora",
+      "quando": "2026-12-11T19:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ]
+    },
+    {
       "slug": "pelada-29-corro-por-voce",
       "quando": "2026-12-11T20:00:00-03:00",
       "destinos": [
         "peladalendaria"
+      ]
+    },
+    {
+      "slug": "cide-04-quem-nunca-abriu-uma-birosca",
+      "quando": "2026-12-12T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ]
+    },
+    {
+      "slug": "cide-05-quanto-a-taxa-pode-subir",
+      "quando": "2026-12-12T19:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ]
+    },
+    {
+      "slug": "cide-06-google-x-mercado-livre",
+      "quando": "2026-12-13T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ]
+    },
+    {
+      "slug": "cide-07-receita-nao-e-lucro",
+      "quando": "2026-12-13T19:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ]
+    },
+    {
+      "slug": "cide-08-mercado-livre-sem-revendedor",
+      "quando": "2026-12-14T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
       ]
     },
     {
@@ -382,54 +444,6 @@
       "resumo": "Farmácia: demo do tema Bula",
       "pagina": "/segmentos/farmacia",
       "aprovado": false
-    },
-    {
-      "slug": "cide-03-loja-propria-fica-fora",
-      "quando": "2026-12-11T19:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
-    },
-    {
-      "slug": "cide-04-quem-nunca-abriu-uma-birosca",
-      "quando": "2026-12-12T12:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
-    },
-    {
-      "slug": "cide-05-quanto-a-taxa-pode-subir",
-      "quando": "2026-12-12T19:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
-    },
-    {
-      "slug": "cide-06-google-x-mercado-livre",
-      "quando": "2026-12-13T12:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
-    },
-    {
-      "slug": "cide-07-receita-nao-e-lucro",
-      "quando": "2026-12-13T19:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
-    },
-    {
-      "slug": "cide-08-mercado-livre-sem-revendedor",
-      "quando": "2026-12-14T12:00:00-03:00",
-      "destinos": [
-        "vitorrgg",
-        "youtube-vitorrgg"
-      ]
     }
   ]
 }
