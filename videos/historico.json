@@ -1103,6 +1103,21 @@
         }
       },
       "publicadoEm": "2026-12-11T20:04:30.505Z"
+    },
+    {
+      "slug": "pelada-36-cinematografia-em-nova-york",
+      "quando": "2026-12-11T17:45:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18078325346759637",
+          "link": "https://www.instagram.com/reel/Dg0n5u-BSBU/",
+          "em": "2026-12-11T20:49:21.193Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T20:49:21.193Z"
     }
   ]
 }
