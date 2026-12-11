@@ -1118,6 +1118,21 @@
         }
       },
       "publicadoEm": "2026-12-11T20:49:21.193Z"
+    },
+    {
+      "slug": "pelada-37-tem-jeito-de-jogador",
+      "quando": "2026-12-11T18:30:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18130813339901125",
+          "link": "https://www.instagram.com/reel/Dg0tHRCRZju/",
+          "em": "2026-12-11T21:34:41.483Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T21:34:41.484Z"
     }
   ]
 }
