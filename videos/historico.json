@@ -1170,6 +1170,21 @@
         }
       },
       "publicadoEm": "2026-12-11T22:35:04.274Z"
+    },
+    {
+      "slug": "pelada-29-corro-por-voce",
+      "quando": "2026-12-11T20:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18104946791422853",
+          "link": "https://www.instagram.com/reel/Dg03aH3hCAf/",
+          "em": "2026-12-11T23:04:52.943Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T23:04:52.944Z"
     }
   ]
 }
