@@ -1044,6 +1044,28 @@
         }
       },
       "publicadoEm": "2026-12-11T14:02:58.133Z"
+    },
+    {
+      "slug": "conector-06-kits-compre-junto",
+      "quando": "2026-12-11T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ],
+      "feito": {
+        "instagram": {
+          "id": "17955260757054851",
+          "link": "https://www.instagram.com/reel/Dg0ARvVhuUn/",
+          "em": "2026-12-11T15:03:24.037Z"
+        },
+        "youtube": {
+          "id": "YmvwsrYR4pc",
+          "link": "https://youtube.com/shorts/YmvwsrYR4pc",
+          "privacidade": "public",
+          "em": "2026-12-11T15:03:26.150Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T15:03:26.150Z"
     }
   ]
 }
