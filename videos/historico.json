@@ -1066,6 +1066,28 @@
         }
       },
       "publicadoEm": "2026-12-11T15:03:26.150Z"
+    },
+    {
+      "slug": "cide-02-o-que-e-a-cide",
+      "quando": "2026-12-11T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18671921323059049",
+          "link": "https://www.instagram.com/reel/Dg0A2bNhUJO/",
+          "em": "2026-12-11T15:08:09.097Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "Jr0bmr7azV0",
+          "link": "https://youtube.com/shorts/Jr0bmr7azV0",
+          "privacidade": "public",
+          "em": "2026-12-11T15:08:10.664Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T15:08:10.664Z"
     }
   ]
 }
