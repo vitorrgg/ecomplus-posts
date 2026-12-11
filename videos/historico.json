@@ -1029,6 +1029,21 @@
         }
       },
       "publicadoEm": "2026-12-11T00:12:10.227Z"
+    },
+    {
+      "slug": "pelada-32-braulino-de-varias-fases",
+      "quando": "2026-12-11T11:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18229805026340144",
+          "link": "https://www.instagram.com/reel/Dgz5YtBPOq7/",
+          "em": "2026-12-11T14:02:58.132Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T14:02:58.133Z"
     }
   ]
 }
