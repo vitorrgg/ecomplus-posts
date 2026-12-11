@@ -1088,6 +1088,21 @@
         }
       },
       "publicadoEm": "2026-12-11T15:08:10.664Z"
+    },
+    {
+      "slug": "pelada-33-pix-de-mil-reais",
+      "quando": "2026-12-11T17:00:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "17999998254103330",
+          "link": "https://www.instagram.com/reel/Dg0ivk0KlEX/",
+          "em": "2026-12-11T20:04:30.505Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T20:04:30.505Z"
     }
   ]
 }
