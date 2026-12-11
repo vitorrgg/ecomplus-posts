@@ -1007,6 +1007,28 @@
         }
       },
       "publicadoEm": "2026-12-10T23:04:49.658Z"
+    },
+    {
+      "slug": "cide-01-quem-paga-o-imposto",
+      "quando": "2026-12-10T21:10:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18119575355188582",
+          "link": "https://www.instagram.com/reel/DgyaTRHhAsC/",
+          "em": "2026-12-11T00:12:08.189Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "W8q063Hb9YI",
+          "link": "https://youtube.com/shorts/W8q063Hb9YI",
+          "privacidade": "public",
+          "em": "2026-12-11T00:12:10.227Z"
+        }
+      },
+      "publicadoEm": "2026-12-11T00:12:10.227Z"
     }
   ]
 }
