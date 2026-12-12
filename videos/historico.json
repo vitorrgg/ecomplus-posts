@@ -1215,6 +1215,21 @@
         }
       },
       "publicadoEm": "2026-12-12T00:50:10.147Z"
+    },
+    {
+      "slug": "pelada-41-marcao-dos-contratos",
+      "quando": "2026-12-11T22:30:00-03:00",
+      "destinos": [
+        "peladalendaria"
+      ],
+      "feito": {
+        "peladalendaria": {
+          "id": "18457086319121801",
+          "link": "https://www.instagram.com/reel/Dg1IpzaBqJ4/",
+          "em": "2026-12-12T01:35:15.940Z"
+        }
+      },
+      "publicadoEm": "2026-12-12T01:35:15.941Z"
     }
   ]
 }
