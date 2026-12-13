@@ -1274,6 +1274,28 @@
         }
       },
       "publicadoEm": "2026-12-12T22:03:55.032Z"
+    },
+    {
+      "slug": "cide-06-google-x-mercado-livre",
+      "quando": "2026-12-13T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "17923105806547024",
+          "link": "https://www.instagram.com/reel/Dg5JvJ5N_cD/",
+          "em": "2026-12-13T15:02:01.539Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "J3yMgU9AYoc",
+          "link": "https://youtube.com/shorts/J3yMgU9AYoc",
+          "privacidade": "public",
+          "em": "2026-12-13T15:02:03.600Z"
+        }
+      },
+      "publicadoEm": "2026-12-13T15:02:03.600Z"
     }
   ]
 }
