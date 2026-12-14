@@ -1,0 +1,22 @@
+O prazo de um projeto de loja quase nunca é decidido pela parte técnica.
+
+Todo fim de ano as operações sentam para definir o que vai acontecer no ano seguinte, e a lista costuma ser parecida: trocar o ERP, abrir um canal B2B, migrar de plataforma, rever meios de pagamento ou logística. A primeira pergunta é sempre quanto tempo cada coisa leva. Sugiro virar a pergunta, porque o prazo é consequência do que já está decidido no dia em que a execução começa.
+
+Acredito que o que segura cronograma é quase sempre a mesma lista:
+
+• o escopo da primeira virada ainda muda de reunião em reunião;
+• ninguém abriu o catálogo para contar quantos produtos estão sem dimensão ou sem descrição;
+• quem responde por preço e regra fiscal não tem hora reservada na agenda para o projeto;
+• os terceiros que entram na homologação ainda não sabem que entram.
+
+Nenhum desses itens depende do fornecedor escolhido, e é justamente por isso que todos podem ser resolvidos agora. Arrumar catálogo, base de clientes e tabela de preço é o trabalho mais subestimado de qualquer migração, e é também o único que pode começar antes de qualquer contrato assinado.
+
+O atraso tem preço, mesmo quando ninguém o coloca numa planilha. Cada mês em que o projeto escorrega é um mês em que você não mexeu na vitrine nem no checkout, e converter mais visitantes em clientes é uma das três formas que uma loja tem de crescer.
+
+Aqui na e-com.plus o storefront é código do lojista, versionado no Git, então a primeira virada pode subir enxuta e o resto entra por fase, com o OMS nativo reunindo os pedidos de todos os canais no mesmo painel e o multilojas abrindo o B2B depois, no mesmo catálogo.
+
+Uma ação para esta semana: pergunte a três pessoas da sua operação o que não pode faltar no dia em que a loja nova entrar no ar e compare as respostas.
+
+Na sua operação, quantos dos projetos de 2027 já têm data, dono e escopo definidos?
+
+#ecommerce #d2c #gestao

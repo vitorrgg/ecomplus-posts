@@ -1,0 +1,7 @@
+Quando uma loja decide trocar de plataforma, a primeira pergunta na mesa costuma ser quanto tempo leva. Na nossa experiência, projetos parecidos terminam em prazos bem diferentes, e a diferença raramente está na complexidade técnica. Ela está no escopo que ainda muda de reunião em reunião, no catálogo que ninguém abriu para contar o que falta e em quem responde por preço e regra fiscal sem uma hora reservada na agenda. Cada mês em que o projeto escorrega é um mês em que você não mexeu na vitrine nem no checkout.
+
+Na e-com.plus o storefront é código do lojista, versionado no Git, então a primeira virada sobe enxuta e o resto entra por fase, com o OMS nativo reunindo os pedidos de todos os canais.
+
+Na sua operação, quantos dos projetos de 2027 já têm data, dono e escopo definidos?
+
+#ecommerce #d2c #lojavirtual #gestao #planejamento #migracao #ecomplus

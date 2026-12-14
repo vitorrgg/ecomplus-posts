@@ -1,0 +1,65 @@
+{
+  "fonte": "https://www.ecommercebrasil.com.br/artigos/planejamento-2027-o-que-precisa-estar-decidido-para-o-projeto-caber-no-prazo",
+  "slug": "decidir-antes-de-contratar",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "análise da semana · planejamento",
+      "titulo": "o prazo não\ndepende do\nfornecedor",
+      "subtitulo": "Em projeto de loja, o que atrasa quase nunca é a parte técnica, e sim o que ficou sem decisão.",
+      "imagem": "writer-laptop.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Decida antes de contratar",
+      "paragrafos": [
+        "Quando uma loja decide trocar de plataforma, a primeira pergunta na mesa costuma ser quanto tempo leva. Sugerimos virar a pergunta, pois o prazo é consequência do que já está decidido quando a execução começa.",
+        "Na nossa experiência, projetos parecidos terminam em prazos bem diferentes, e a diferença raramente está na complexidade técnica."
+      ],
+      "tema": "claro",
+      "imagem": null
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que segura um projeto de loja",
+      "itens": [
+        "O escopo da primeira virada ainda muda de reunião em reunião",
+        "Ninguém abriu o catálogo para contar quantos produtos estão sem dimensão ou sem descrição",
+        "Quem responde por preço e regra fiscal não tem hora reservada na agenda para o projeto",
+        "Os terceiros que entram na homologação ainda não sabem que entram"
+      ],
+      "tema": "escuro",
+      "imagem": null
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O atraso tem preço",
+      "paragrafos": [
+        "Cada mês em que o projeto escorrega é um mês em que você não mexeu na vitrine nem no checkout, e converter mais visitantes é uma das três formas de crescer."
+      ],
+      "tema": "claro",
+      "imagem": "wireframe-sketch.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como isso fica na e-com.plus",
+      "paragrafos": [
+        "Na e-com.plus o storefront é código seu, versionado no Git, então a primeira virada pode subir enxuta e o resto entra por fase, sem refazer o que já está no ar.",
+        "O OMS nativo reúne os pedidos de todos os canais no mesmo painel, o construtor de páginas publica mudança sem chamado e o multilojas abre o B2B depois, no mesmo catálogo."
+      ],
+      "tema": "escuro",
+      "imagem": null
+    },
+    {
+      "tipo": "fechamento",
+      "paragrafos": [
+        "Acreditamos que o projeto de 2027 começa agora, pois as decisões que seguram o prazo não dependem do fornecedor escolhido.",
+        "Esta semana, pergunte a três pessoas da sua operação o que não pode faltar no dia em que a loja nova entrar no ar, e compare as respostas."
+      ],
+      "tema": "claro",
+      "imagem": null
+    }
+  ],
+  "legenda": "Quando uma loja decide trocar de plataforma, a primeira pergunta na mesa costuma ser quanto tempo leva. Na nossa experiência, projetos parecidos terminam em prazos bem diferentes, e a diferença raramente está na complexidade técnica. Ela está no escopo que ainda muda de reunião em reunião, no catálogo que ninguém abriu para contar o que falta e em quem responde por preço e regra fiscal sem uma hora reservada na agenda. Cada mês em que o projeto escorrega é um mês em que você não mexeu na vitrine nem no checkout.\n\nNa e-com.plus o storefront é código do lojista, versionado no Git, então a primeira virada sobe enxuta e o resto entra por fase, com o OMS nativo reunindo os pedidos de todos os canais.\n\nNa sua operação, quantos dos projetos de 2027 já têm data, dono e escopo definidos?\n\n#ecommerce #d2c #lojavirtual #gestao #planejamento #migracao #ecomplus",
+  "linkedin": "O prazo de um projeto de loja quase nunca é decidido pela parte técnica.\n\nTodo fim de ano as operações sentam para definir o que vai acontecer no ano seguinte, e a lista costuma ser parecida: trocar o ERP, abrir um canal B2B, migrar de plataforma, rever meios de pagamento ou logística. A primeira pergunta é sempre quanto tempo cada coisa leva. Sugiro virar a pergunta, porque o prazo é consequência do que já está decidido no dia em que a execução começa.\n\nAcredito que o que segura cronograma é quase sempre a mesma lista:\n\n• o escopo da primeira virada ainda muda de reunião em reunião;\n• ninguém abriu o catálogo para contar quantos produtos estão sem dimensão ou sem descrição;\n• quem responde por preço e regra fiscal não tem hora reservada na agenda para o projeto;\n• os terceiros que entram na homologação ainda não sabem que entram.\n\nNenhum desses itens depende do fornecedor escolhido, e é justamente por isso que todos podem ser resolvidos agora. Arrumar catálogo, base de clientes e tabela de preço é o trabalho mais subestimado de qualquer migração, e é também o único que pode começar antes de qualquer contrato assinado.\n\nO atraso tem preço, mesmo quando ninguém o coloca numa planilha. Cada mês em que o projeto escorrega é um mês em que você não mexeu na vitrine nem no checkout, e converter mais visitantes em clientes é uma das três formas que uma loja tem de crescer.\n\nAqui na e-com.plus o storefront é código do lojista, versionado no Git, então a primeira virada pode subir enxuta e o resto entra por fase, com o OMS nativo reunindo os pedidos de todos os canais no mesmo painel e o multilojas abrindo o B2B depois, no mesmo catálogo.\n\nUma ação para esta semana: pergunte a três pessoas da sua operação o que não pode faltar no dia em que a loja nova entrar no ar e compare as respostas.\n\nNa sua operação, quantos dos projetos de 2027 já têm data, dono e escopo definidos?\n\n#ecommerce #d2c #gestao"
+}
