@@ -1,0 +1,22 @@
+A contribuição que o Congresso acabou de aprovar não cai sobre o seu pedido, ela cai sobre a comissão da plataforma.
+
+Essa diferença muda a conta. Na intermediação, o valor da venda é seu e fica fora da base, então o que sobra para ser tributado é a remuneração que o marketplace cobra para intermediar. Por isso o efeito, na origem, é uma fração pequena de cada pedido.
+
+O ponto que decide o tamanho disso na sua operação é outro: quanto a plataforma vai recompor na tabela de comissão para preservar a margem dela. E esse custo tem um detalhe que pesa, porque a contribuição repassada não gera crédito e ainda entra na base dos tributos que incidem sobre a comissão.
+
+A ABIACOM simulou um lojista que fatura 100 mil reais por mês em marketplace, paga 16% de comissão e opera com 5% de margem líquida. Se a plataforma repassar a conta inteira, mantidas as demais condições, o lucro mensal cai perto de 17%. Quem está no Simples Nacional sente mais, porque não aproveita crédito, e quem trabalha com margem curta sente primeiro.
+
+O que eu acompanharia nas próximas semanas:
+
+• a tabela de comissão, porque dezembro é quando as plataformas revisam condições para o ano seguinte;
+• quanto você gasta em anúncio patrocinado dentro da vitrine, que também entra nessa base;
+• o calendário, porque a cobrança começa em abril de 2027;
+• o regulamento, que ainda vai dizer quem paga menos e por qual critério.
+
+Aqui na e-com.plus o nosso modelo não cobra comissão sobre o faturamento do lojista, então a mesma venda feita na loja própria não carrega esse custo nem o que for repassado dentro dele. A integração com marketplaces continua, porque a loja própria convive com o canal, e o OMS nativo deixa os pedidos dos dois lados no mesmo painel.
+
+Uma ação para esta semana: calcule quanto da sua receita passa por comissão hoje e quanto sobraria se metade desses clientes comprasse direto de você.
+
+Na sua operação, quanto da receita de hoje passa por comissão de plataforma?
+
+#ecommerce #d2c #marketplace
