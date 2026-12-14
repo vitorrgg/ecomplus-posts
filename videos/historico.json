@@ -1318,6 +1318,28 @@
         }
       },
       "publicadoEm": "2026-12-13T22:03:30.436Z"
+    },
+    {
+      "slug": "cide-08-mercado-livre-sem-revendedor",
+      "quando": "2026-12-14T12:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18144051421652214",
+          "link": "https://www.instagram.com/reel/Dg7ugxjomyG/",
+          "em": "2026-12-14T15:01:49.852Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "KyPaGWGr6No",
+          "link": "https://youtube.com/shorts/KyPaGWGr6No",
+          "privacidade": "public",
+          "em": "2026-12-14T15:01:52.096Z"
+        }
+      },
+      "publicadoEm": "2026-12-14T15:01:52.096Z"
     }
   ]
 }
