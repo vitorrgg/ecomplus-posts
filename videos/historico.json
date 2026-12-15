@@ -1340,6 +1340,28 @@
         }
       },
       "publicadoEm": "2026-12-14T15:01:52.096Z"
+    },
+    {
+      "slug": "consultoria-11-11-quanto-o-mercado-livre-cobra",
+      "quando": "2026-12-15T18:00:00-03:00",
+      "destinos": [
+        "vitorrgg",
+        "youtube-vitorrgg"
+      ],
+      "feito": {
+        "vitorrgg": {
+          "id": "18142198471710221",
+          "link": "https://www.instagram.com/reel/Dg-8jNeoyKD/",
+          "em": "2026-12-15T21:02:11.576Z"
+        },
+        "youtube-vitorrgg": {
+          "id": "Ab2cqYCn7xk",
+          "link": "https://youtube.com/shorts/Ab2cqYCn7xk",
+          "privacidade": "public",
+          "em": "2026-12-15T21:02:13.441Z"
+        }
+      },
+      "publicadoEm": "2026-12-15T21:02:13.441Z"
     }
   ]
 }
