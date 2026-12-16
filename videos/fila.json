@@ -1,16 +1,6 @@
 {
   "pendentes": [
     {
-      "slug": "motion-segmentos-pet",
-      "quando": "2026-12-16T12:00:00-03:00",
-      "destinos": [
-        "instagram"
-      ],
-      "titulo": "A ração acaba todo mês",
-      "resumo": "Pet shop: demo do tema Focinho",
-      "pagina": "/segmentos/pet"
-    },
-    {
       "slug": "conector-07-nada-muda-sem-autorizar",
       "quando": "2026-12-18T12:00:00-03:00",
       "destinos": [

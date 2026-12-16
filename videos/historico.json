@@ -1362,6 +1362,24 @@
         }
       },
       "publicadoEm": "2026-12-15T21:02:13.441Z"
+    },
+    {
+      "slug": "motion-segmentos-pet",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "destinos": [
+        "instagram"
+      ],
+      "titulo": "A ração acaba todo mês",
+      "resumo": "Pet shop: demo do tema Focinho",
+      "pagina": "/segmentos/pet",
+      "feito": {
+        "instagram": {
+          "id": "18137778085877613",
+          "link": "https://www.instagram.com/reel/DhA4i1zhmoj/",
+          "em": "2026-12-16T15:05:27.127Z"
+        }
+      },
+      "publicadoEm": "2026-12-16T15:05:27.128Z"
     }
   ]
 }
