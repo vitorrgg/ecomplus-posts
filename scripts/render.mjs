@@ -11,6 +11,7 @@ import {
   textSlide,
   listSlide,
   closingSlide,
+  printSlide,
 } from '../templates/slides.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -23,6 +24,7 @@ const BUILDERS = {
   texto: textSlide,
   lista: listSlide,
   fechamento: closingSlide,
+  print: printSlide,
 };
 
 const slug = process.argv[2];
@@ -72,7 +74,7 @@ if (slides.length === 0) {
   process.exit(1);
 }
 
-if (!slides.some((s) => s.imagem)) {
+if (!slides.some((s) => s.imagem || s.prints)) {
   console.warn('⚠ Nenhum slide desse post usa "imagem" — considere adicionar ao menos uma foto ilustrativa (ver templates/assets/photos/).');
 }
 

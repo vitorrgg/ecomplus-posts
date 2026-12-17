@@ -92,6 +92,7 @@ Cada slide do `brief.md` é um bloco yaml com `tipo` + os campos daquele tipo:
 | `capa-vitrine` | `chapeu`, `titulo`, `enderecos`, `imagem`, `imagemSecundaria` | idem |
 | `texto` | `titulo` (opcional), `paragrafos` (lista) | conteúdo corrido, 1-3 parágrafos |
 | `lista` | `titulo`, `itens` (lista) | quando o conteúdo é uma lista de pontos |
+| `print` | `titulo`, `paragrafos` (lista), `prints` (lista de PNG em `templates/assets/prints/`), `altura`, `fundo`, `moldura`, `nota` | mostrar telas do sistema inteiras, sem corte |
 | `fechamento` | `paragrafos` (lista) | último slide, fecha com o logo |
 
 ### Os três modelos de capa

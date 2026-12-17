@@ -508,3 +508,68 @@ export function coverVitrineSlide({ chapeu, titulo, enderecos = [], imagem, imag
     ),
   ].filter(Boolean));
 }
+
+/* ------------------------------------------------------------------ *
+ * `print` — título, texto curto e uma ou mais telas do sistema empilhadas.
+ *
+ * Diferente do `imagem` dos outros slides, o print entra inteiro, sem corte:
+ * a largura é a mesma para todos e encolhe só se a pilha passar de `altura`.
+ * Arquivos em templates/assets/prints/, em PNG (texto fino borra em JPEG) e
+ * capturados em escala 3x de uma janela estreita, para a letra ficar legível
+ * no celular.
+ *
+ * `fundo` é a cor da moldura (use a do card quando o print é de tema escuro) e
+ * `moldura: false` encosta o print na borda arredondada.
+ * ------------------------------------------------------------------ */
+const PRINT_PAD = 28;
+const PRINT_GAP = 24;
+
+function lerPrint(filename) {
+  const buf = readFileSync(join(rootDir, 'templates', 'assets', 'prints', filename));
+  // largura e altura ficam no cabeçalho IHDR do PNG
+  return { src: `data:image/png;base64,${buf.toString('base64')}`, w: buf.readUInt32BE(16), h: buf.readUInt32BE(20) };
+}
+
+export function printSlide({ titulo, paragrafos = [], prints, altura = 800, fundo = '#ffffff', moldura = true, nota, tema }) {
+  const light = tema === 'claro';
+  const textColor = light ? tokens.colorText : '#ffffff';
+  const imagens = prints.map(lerPrint);
+  const pad = moldura ? PRINT_PAD : 0;
+  const proporcao = imagens.reduce((soma, { w, h }) => soma + h / w, 0);
+  const livre = altura - imagens.length * pad * 2 - (imagens.length - 1) * PRINT_GAP;
+  const largura = Math.round(Math.min(900 - pad * 2, livre / proporcao));
+
+  return frame(
+    [
+      textBlock(titulo, {
+        flexDirection: 'column', width: '100%', fontWeight: 700, fontSize: 50,
+        color: textColor, lineHeight: 1.2, marginBottom: 24,
+      }),
+      ...paragrafos.map((p, i) => textBlock(p, {
+        flexDirection: 'column', width: '100%', fontSize: 32, color: textColor,
+        lineHeight: 1.38, marginTop: i ? 16 : 0,
+      })),
+      flex(
+        { flexDirection: 'column', width: '100%', alignItems: 'center', marginTop: '44px' },
+        imagens.map(({ src, w, h }, i) => flex(
+          {
+            width: `${largura + pad * 2}px`,
+            padding: `${pad}px`,
+            marginTop: i ? `${PRINT_GAP}px` : 0,
+            borderRadius: '24px',
+            backgroundColor: fundo,
+            boxShadow: light ? '0 18px 50px rgba(87,13,93,0.16)' : '0 24px 70px rgba(0,0,0,0.45)',
+          },
+          [{ type: 'img', props: { src, width: largura, height: Math.round((largura * h) / w), style: { borderRadius: moldura ? 0 : '24px' } } }],
+        )),
+      ),
+      nota
+        ? textBlock(nota, {
+            position: 'absolute', left: '90px', bottom: '52px', fontSize: 22,
+            color: light ? 'rgba(35,24,31,0.6)' : 'rgba(255,255,255,0.65)',
+          })
+        : null,
+    ].filter(Boolean),
+    { paddingTop: 110, light },
+  );
+}
