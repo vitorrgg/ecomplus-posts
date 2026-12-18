@@ -1380,6 +1380,28 @@
         }
       },
       "publicadoEm": "2026-12-16T15:05:27.128Z"
+    },
+    {
+      "slug": "conector-07-nada-muda-sem-autorizar",
+      "quando": "2026-12-18T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ],
+      "feito": {
+        "instagram": {
+          "id": "18146742298616952",
+          "link": "https://www.instagram.com/reel/DhGCE6vtrhI/",
+          "em": "2026-12-18T15:05:16.974Z"
+        },
+        "youtube": {
+          "id": "kYPSSr0Bb2M",
+          "link": "https://youtube.com/shorts/kYPSSr0Bb2M",
+          "privacidade": "public",
+          "em": "2026-12-18T15:05:18.513Z"
+        }
+      },
+      "publicadoEm": "2026-12-18T15:05:18.514Z"
     }
   ]
 }
