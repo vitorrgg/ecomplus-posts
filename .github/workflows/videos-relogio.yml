@@ -1,4 +1,5 @@
-# Relógio da fila de vídeos (videos/fila.json).
+# Relógio da fila de vídeos (videos/fila.json) e dos carrosséis com data marcada (itens com
+# `quando` em ecb/fila.json, como Natal e ano novo), que ele dispara pelo ecb-publicar.
 #
 # O cron do videos-publicar ('7 * * * *') atrasa e pula muito neste repo: em nov–dez/2026 ele
 # rodou só a cada ~8 h, e um vídeo marcado para 12h saía às 20h. Este job fica de pé por quase
@@ -35,6 +36,7 @@ jobs:
         run: |
           fim=$(( $(date +%s) + 340 * 60 ))
           ultimo=""; ultimo_t=0
+          ultimo_ecb=""; ultimo_ecb_t=0
           while [ "$(date +%s)" -lt "$fim" ]; do
             # slugs que já chegaram no horário (mesma regra do proximo() do publicar.mjs)
             vencidos=$(gh api "repos/$REPO/contents/videos/fila.json?ref=master" \
@@ -56,6 +58,29 @@ jobs:
                && { [ "$vencidos" != "$ultimo" ] || [ $(( agora - ultimo_t )) -ge 1800 ]; }; then
               echo "$(date -u +%FT%TZ) na hora: $vencidos -> disparando videos-publicar"
               gh workflow run videos-publicar.yml -R "$REPO" --ref master && { ultimo="$vencidos"; ultimo_t=$agora; }
+            fi
+
+            # carrosséis com data marcada: um por vez, pelo slug; mesma espera de 30 min se falhar
+            slug_ecb=$(gh api "repos/$REPO/contents/ecb/fila.json?ref=master" \
+                -H 'Accept: application/vnd.github.raw' 2>/dev/null | node -e '
+              let s = ""; process.stdin.on("data", (d) => { s += d; }).on("end", () => {
+                try {
+                  const agora = new Date();
+                  const p = JSON.parse(s).pendentes.find((p) => p.aprovado !== false
+                    && p.quando && new Date(p.quando) <= agora);
+                  console.log(p ? p.slug : "");
+                } catch { console.log(""); }
+              });') || slug_ecb=""
+            if [ -n "$slug_ecb" ]; then
+              agora=$(date +%s)
+              ocupado_ecb=$(gh run list -R "$REPO" -w ecb-publicar.yml -L 5 --json status \
+                -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo 1)
+              if [ "$ocupado_ecb" = "0" ] \
+                 && { [ "$slug_ecb" != "$ultimo_ecb" ] || [ $(( agora - ultimo_ecb_t )) -ge 1800 ]; }; then
+                echo "$(date -u +%FT%TZ) na hora: $slug_ecb -> disparando ecb-publicar"
+                gh workflow run ecb-publicar.yml -R "$REPO" --ref master -f slug="$slug_ecb" \
+                  && { ultimo_ecb="$slug_ecb"; ultimo_ecb_t=$agora; }
+              fi
             fi
             sleep 300
           done

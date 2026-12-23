@@ -129,6 +129,20 @@ Limites da API que o script respeita: só JPEG, 2 a 10 imagens por carrossel, pr
 
 Com os segredos do Instagram no lugar e a fila já comitada, dispare *ECB — publicar no Instagram* com *dry run* marcado e confira URLs e legenda no log. Se estiver certo, rode sem dry run ou espere o próximo horário (seg/qua/sex 12:00). Depois rode a geração uma vez (*Run now* na rotina da nuvem, ou `semana-local.sh`) e confira `output/ecb-*/` e `posts/ecb-*/legenda.txt` no commit resultante.
 
+## Post com data marcada (Natal, ano novo…)
+
+Um item da fila pode ter `quando`, com data, hora e fuso:
+
+```json
+{ "slug": "natal-2026", "serie": "data", "titulo": "Feliz Natal", "quando": "2026-12-25T09:00:00-03:00", "aprovado": null }
+```
+
+Ele não sai antes desse horário nem ocupa a vez das análises. O `videos-relogio.yml`, que confere
+as filas a cada 5 min, dispara o `ecb-publicar.yml` com o slug na hora certa; se o relógio falhar,
+a próxima rodada agendada do `ecb-publicar.yml` publica. O brief é escrito à mão e pode usar
+`ilustracao` (SVG em `templates/assets/ilustracoes/`) na `capa` e no `fechamento`, e `destaque`
+(palavra ou número grande) na `capa`. Sem `linkedin.txt`, o post sai só no Instagram.
+
 ## Série do livro
 
 Um post por semana (quinta 12:00) com um trecho do livro *Como escalar seu e-commerce*, do Vitor.

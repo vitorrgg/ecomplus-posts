@@ -104,10 +104,14 @@ export async function publicar({ slug, dryRun = false, conta, legenda: legendaFi
   return { id: publicado, permalink };
 }
 
-function proximoDaFila(fila, serie = 'ecb') {
+// Item com `quando` (post de data comemorativa) só sai a partir desse horário e, chegada a
+// hora, passa na frente. Quem o dispara no horário é o videos-relogio.yml, com --slug; aqui
+// é a reserva, caso o relógio falhe.
+export function proximoDaFila(fila, serie = 'ecb', agora = new Date()) {
   const exige = String(process.env.ECB_EXIGE_APROVACAO).toLowerCase() === 'true';
-  return fila.pendentes.find((p) => (p.serie ?? 'ecb') === serie
-    && (exige ? p.aprovado === true : p.aprovado !== false));
+  const liberados = fila.pendentes.filter((p) => (exige ? p.aprovado === true : p.aprovado !== false));
+  return liberados.find((p) => p.quando && new Date(p.quando) <= agora)
+    ?? liberados.find((p) => !p.quando && (p.serie ?? 'ecb') === serie);
 }
 
 const ehMain = process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop());

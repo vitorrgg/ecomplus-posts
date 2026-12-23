@@ -23,6 +23,12 @@ function photoDataUri(filename) {
   return toDataUri(join(rootDir, 'templates', 'assets', 'photos', filename), 'image/jpeg');
 }
 
+// Ilustração de fundo (SVG 1080x1350, transparente) em templates/assets/ilustracoes/,
+// usada nos posts de data comemorativa por cima do gradiente escuro.
+function ilustracaoDataUri(filename) {
+  return toDataUri(join(rootDir, 'templates', 'assets', 'ilustracoes', filename), 'image/svg+xml');
+}
+
 // logo original: 600x147px
 const LOGO_W = 190;
 const LOGO_H = Math.round((LOGO_W * 147) / 600);
@@ -104,7 +110,7 @@ function bottomRow({ showArrow, light }) {
 // `bgPhoto` for passado, foto full-bleed com um degradê escuro por cima na
 // metade inferior pra manter o texto legível (sempre em tema escuro, já que
 // é a própria foto que ocupa o slide inteiro).
-function frame(children, { paddingTop, bgPhoto, light }) {
+function frame(children, { paddingTop, bgPhoto, light, ilustracao }) {
   const background = bgPhoto
     ? [
         { type: 'img', props: { src: photoDataUri(bgPhoto), width: 1080, height: 1350, style: { position: 'absolute', top: 0, left: 0, objectFit: 'cover' } } },
@@ -125,7 +131,12 @@ function frame(children, { paddingTop, bgPhoto, light }) {
       ]
     : light
       ? []
-      : [{ type: 'img', props: { src: stripes, width: 1080, height: 1350, style: { position: 'absolute', top: 0, left: 0 } } }];
+      : [
+          { type: 'img', props: { src: stripes, width: 1080, height: 1350, style: { position: 'absolute', top: 0, left: 0 } } },
+          ...(ilustracao
+            ? [{ type: 'img', props: { src: ilustracaoDataUri(ilustracao), width: 1080, height: 1350, style: { position: 'absolute', top: 0, left: 0 } } }]
+            : []),
+        ];
   return {
     type: 'div',
     props: {
@@ -161,7 +172,7 @@ function titleStyle(light) {
   };
 }
 
-export function coverSlide({ eyebrow, titulo, subtitulo, imagem, tema }) {
+export function coverSlide({ eyebrow, destaque, titulo, subtitulo, imagem, ilustracao, tema }) {
   const light = tema === 'claro';
   // fundo claro não usa foto full-bleed (perderia o contraste que dá legibilidade
   // ao degradê) — nesse tema a imagem entra como bloco arredondado, como no texto/fechamento.
@@ -172,6 +183,8 @@ export function coverSlide({ eyebrow, titulo, subtitulo, imagem, tema }) {
       eyebrow
         ? textBlock(eyebrow, { fontSize: 26, color: light ? tokens.colorBrand : 'rgba(255,255,255,0.85)', marginBottom: 20 })
         : null,
+      // número ou palavra grande acima do título (ex.: o ano, no post de ano novo)
+      destaque ? textBlock(String(destaque), { ...titleStyle(light), fontSize: '300px', lineHeight: 0.9, marginBottom: 28 }) : null,
       textBlock(titulo, titleStyle(light)),
       subtitulo
         ? textBlock(subtitulo, {
@@ -186,7 +199,7 @@ export function coverSlide({ eyebrow, titulo, subtitulo, imagem, tema }) {
       light && imagem ? photoBlock(imagem, { height: 420, marginTop: 44 }) : null,
       bottomRow({ showArrow: true, light }),
     ].filter(Boolean),
-    { paddingTop: bgPhoto ? 640 : light && imagem ? 380 : 470, bgPhoto, light },
+    { paddingTop: bgPhoto ? 640 : ilustracao ? (destaque ? 560 : 800) : light && imagem ? 380 : 470, bgPhoto, light, ilustracao },
   );
 }
 
@@ -271,7 +284,7 @@ export function listSlide({ titulo, itens, imagem, tema, alinhamento }) {
   );
 }
 
-export function closingSlide({ paragrafos, imagem, tema, alinhamento }) {
+export function closingSlide({ paragrafos, imagem, ilustracao, tema, alinhamento }) {
   const light = tema === 'claro';
   const dir = alinhamento === 'direita';
   const textColor = light ? tokens.colorText : '#ffffff';
@@ -294,7 +307,7 @@ export function closingSlide({ paragrafos, imagem, tema, alinhamento }) {
       imagem ? photoBlock(imagem, { height: 380, marginTop: 40 }) : null,
       bottomRow({ showArrow: false, light }),
     ].filter(Boolean),
-    { paddingTop: imagem ? 250 : 290, light },
+    { paddingTop: imagem ? 250 : 290, light, ilustracao },
   );
 }
 

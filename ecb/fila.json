@@ -7,6 +7,20 @@
       "titulo": "Cide-Digital: o que pode mudar para quem vende em marketplace e no delivery",
       "semana": "2026-12-14",
       "aprovado": null
+    },
+    {
+      "slug": "natal-2026",
+      "serie": "data",
+      "titulo": "Feliz Natal",
+      "quando": "2026-12-25T09:00:00-03:00",
+      "aprovado": null
+    },
+    {
+      "slug": "ano-novo-2027",
+      "serie": "data",
+      "titulo": "Feliz ano novo",
+      "quando": "2027-01-01T09:00:00-03:00",
+      "aprovado": null
     }
   ]
 }
