@@ -1,0 +1,9 @@
+Dá para mudar o visual da sua loja conversando com uma IA.
+
+Na e-com.plus a frente da loja fica no GitHub, com tudo versionado. Com o acesso ao repositório, você clona a loja no seu computador e pede as alterações no Claude Code ou no Codex.
+
+É o caminho para mudanças mais profundas do que o editor visual permite.
+
+O que você mudaria primeiro na sua loja?
+
+#ecommerce #lojavirtual #ecomplus #claudecode #inteligenciaartificial

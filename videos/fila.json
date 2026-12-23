@@ -341,6 +341,102 @@
       "resumo": "Farmácia: demo do tema Bula",
       "pagina": "/segmentos/farmacia",
       "aprovado": false
+    },
+    {
+      "slug": "primeiros-passos-01-o-minimo-para-vender",
+      "quando": "2027-01-04T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-02-loja-pelo-chatgpt",
+      "quando": "2027-01-11T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-03-nao-publique-toda-hora",
+      "quando": "2027-01-18T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-04-pagamento-na-entrega",
+      "quando": "2027-01-25T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-05-produto-sem-estoque",
+      "quando": "2027-02-01T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-06-chat-topico-ou-ticket",
+      "quando": "2027-02-08T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-07-barra-de-anuncios",
+      "quando": "2027-02-15T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-08-precisa-de-categoria",
+      "quando": "2027-02-22T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-09-frete-proprio",
+      "quando": "2027-03-01T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-10-ordem-da-pagina-inicial",
+      "quando": "2027-03-08T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-11-relatorios-do-painel",
+      "quando": "2027-03-15T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
+      "slug": "primeiros-passos-12-editar-a-loja-com-ia",
+      "quando": "2027-03-22T12:00:00-03:00",
+      "destinos": [
+        "instagram",
+        "youtube"
+      ]
     }
   ]
 }
