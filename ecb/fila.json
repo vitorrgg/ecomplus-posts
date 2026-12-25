@@ -1,13 +1,6 @@
 {
   "pendentes": [
     {
-      "slug": "natal-2026",
-      "serie": "data",
-      "titulo": "Feliz Natal",
-      "quando": "2026-12-25T09:00:00-03:00",
-      "aprovado": null
-    },
-    {
       "slug": "ano-novo-2027",
       "serie": "data",
       "titulo": "Feliz ano novo",
