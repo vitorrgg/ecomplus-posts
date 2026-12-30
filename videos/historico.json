@@ -1464,6 +1464,24 @@
         }
       },
       "publicadoEm": "2026-12-29T21:03:34.062Z"
+    },
+    {
+      "slug": "motion-segmentos-suplementos",
+      "quando": "2026-12-30T12:00:00-03:00",
+      "destinos": [
+        "instagram"
+      ],
+      "titulo": "O cliente não compara potes",
+      "resumo": "Suplementos: demo do tema Dose",
+      "pagina": "/segmentos/suplementos",
+      "feito": {
+        "instagram": {
+          "id": "17871838941675788",
+          "link": "https://www.instagram.com/reel/Dhk7SmsTd2u/",
+          "em": "2026-12-30T15:02:28.543Z"
+        }
+      },
+      "publicadoEm": "2026-12-30T15:02:28.544Z"
     }
   ]
 }

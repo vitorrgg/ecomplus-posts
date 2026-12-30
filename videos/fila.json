@@ -1,16 +1,6 @@
 {
   "pendentes": [
     {
-      "slug": "motion-segmentos-suplementos",
-      "quando": "2026-12-30T12:00:00-03:00",
-      "destinos": [
-        "instagram"
-      ],
-      "titulo": "O cliente não compara potes",
-      "resumo": "Suplementos: demo do tema Dose",
-      "pagina": "/segmentos/suplementos"
-    },
-    {
       "slug": "consultoria-14-14-mercado-livre-flex",
       "quando": "2027-01-05T18:00:00-03:00",
       "destinos": [
