@@ -30,7 +30,7 @@ posts/<slug>/
 scripts/
   render.mjs              Lê o brief + templates, gera um PNG por slide via Satori + resvg
   gen-texture.mjs          Gera templates/assets/stripes.png (só precisa rodar de novo se quiser mudar a textura)
-  ecb/                     Rotina semanal "mais lidos do E-Commerce Brasil" → posts → Instagram (ver ecb/README.md)
+  ecb/                     Rotina semanal: pautas do feed do E-Commerce Brasil → posts → Instagram (ver ecb/README.md)
 ecb/                     Estado da rotina semanal: fila, histórico e coletas por semana
 output/<slug>/           PNGs gerados (1080×1350, pronto pra Instagram); posts ecb-* têm também os JPEGs
 .github/workflows/       ecb-publicar.yml (seg/qua/sex: publicar) e ecb-semanal.yml (gerar pela API, manual)
@@ -38,8 +38,8 @@ output/<slug>/           PNGs gerados (1080×1350, pronto pra Instagram); posts 
 
 ## Rotina automática semanal (E-Commerce Brasil → Instagram)
 
-Toda segunda uma rotina do Claude Code (plano Max, na nuvem ou local) coleta os
-artigos mais lidos do E-Commerce Brasil e, usando cada um como pauta, escreve um
+Toda segunda uma rotina do Claude Code (plano Max, na nuvem ou local) lê o
+feed do E-Commerce Brasil, escolhe três pautas de temas diferentes e, para cada uma, escreve um
 carrossel de análise original cruzando o tema com recursos da e-com.plus,
 renderiza e comita na fila; o GitHub Actions publica um por vez no @ecomplus.io
 segunda, quarta e sexta ao meio-dia. Setup (segredos, token

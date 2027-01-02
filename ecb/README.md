@@ -1,14 +1,14 @@
-# Rotina ECB — mais lidos do E-Commerce Brasil no Instagram
+# Rotina ECB — pautas do E-Commerce Brasil no Instagram
 
-Toda semana, os artigos mais lidos do portal [E-Commerce Brasil](https://www.ecommercebrasil.com.br/)
-servem de **pauta** pra carrosséis de análise original da e-com.plus — o tema do
+Toda semana, três matérias recentes do portal [E-Commerce Brasil](https://www.ecommercebrasil.com.br/),
+de temas diferentes, servem de **pauta** pra carrosséis de análise original da e-com.plus — o tema do
 artigo cruzado com a realidade de quem tem loja própria e com os recursos da
 plataforma (lista em [`recursos.md`](recursos.md)). Não é resumo e não cita fonte
 nem autor; números entram com o nome de quem fez o estudo. Os posts saem com a
 identidade visual da marca no Instagram [@ecomplus.io](https://www.instagram.com/ecomplus.io).
 
 ```
-segunda 09:00        geração          coleta "Mais Lidos" → análises (Claude Code, plano Max) → PNG + JPEG → commit na fila
+segunda 09:00        geração          lê o feed → escolhe 3 pautas → análises (Claude Code, plano Max) → PNG + JPEG → commit na fila
                                       + 1 post da série do livro (pauta de ecb/livro/pautas.json)
 seg/qua/sex 12:00    ecb-publicar.yml publica a próxima análise da fila no Instagram → registra no histórico
 quinta 12:00         ecb-publicar.yml publica o próximo post da série do livro
@@ -35,9 +35,10 @@ manual, sem agenda.
 
 | Arquivo | O que faz |
 |---|---|
-| `scripts/ecb/mais-lidos.mjs` | Lê o bloco "Mais Lidos" da home (5 itens) e o texto de cada artigo. Grava `ecb/semanas/<segunda>.json`. Pula artigos já usados em semanas anteriores. |
+| `scripts/ecb/pautas.mjs` | Lê o [feed RSS](https://www.ecommercebrasil.com.br/feed) (cerca de 30 matérias, com o texto completo) e lista as ainda não usadas. Com `--escolher <urls> --temas <temas>`, grava as pautas da semana em `ecb/semanas/<segunda>.json` e recusa tema repetido. Sem a escolha, vale uma seleção automática por palavras-chave, que é o que `semana.mjs` (geração local e pela API) usa. Os textos das candidatas ficam em `ecb/rascunho/`, fora do git. |
+| `scripts/ecb/mais-lidos.mjs` | Nome antigo do coletor, mantido para o prompt antigo da rotina não quebrar. Chama `pautas.mjs`. |
 | `scripts/ecb/gerar-briefs.mjs` | Pra cada artigo, obtém uma análise original em 5 a 7 slides + legenda (saída estruturada, `claude-opus-5`), com o penúltimo slide cruzando o tema com recursos da e-com.plus. Três vias: `--via claude-code` (padrão, `claude -p` local), `--via api` (SDK, precisa de `ANTHROPIC_API_KEY`) ou `--from-json` (JSONs já escritos, é o que a rotina na nuvem usa). Escreve `posts/<slug>/brief.md` e `legenda.txt`, registra em `ecb/historico.json` e enfileira em `ecb/fila.json`. |
-| `scripts/ecb/capas.mjs` | Impede foto de capa repetida na grade do perfil: a capa nova não pode repetir nenhuma das últimas 12 (publicados + fila), nem a de outro post do mesmo lote. `gerar-briefs.mjs` recusa o lote com a lista de fotos livres, e `mais-lidos.mjs` já grava essa lista em `capasLivres`. `node scripts/ecb/capas.mjs` mostra a grade e aponta repetições. |
+| `scripts/ecb/capas.mjs` | Impede foto de capa repetida na grade do perfil: a capa nova não pode repetir nenhuma das últimas 12 (publicados + fila), nem a de outro post do mesmo lote. `gerar-briefs.mjs` recusa o lote com a lista de fotos livres, e `pautas.mjs` já grava essa lista em `capasLivres`. `node scripts/ecb/capas.mjs` mostra a grade e aponta repetições. |
 | `ecb/PROMPT.md` | As regras editoriais. É o mesmo texto pro `claude -p`, pra API e pra rotina na nuvem — editar aqui muda o tom e a estrutura dos posts. |
 | `ecb/recursos.md` | Lista de recursos da e-com.plus que a Claude pode citar. Editar aqui muda o que ela sabe da plataforma. |
 | `ecb/ESQUEMA.json` | Formato de saída (derivado do zod em `gerar-briefs.mjs`; regravar com `npm run ecb:esquema` se mudar os campos). |
@@ -251,7 +252,7 @@ A publicação de verdade só funciona com a fila comitada e enviada ao GitHub, 
 ## Cuidados
 
 - **Originalidade**: o prompt trata o artigo só como pauta, proíbe reproduzir frases dele e pede análise própria; dados entram com o nome de quem fez o estudo (NIQ, Worldpanel…), nunca do veículo. Se quiser voltar a creditar o portal, é uma linha no `SISTEMA` de `gerar-briefs.mjs`.
-- **Layout do site**: a coleta depende do HTML da home (classe `mais-lidos`, `data-datalayer` nos cards, `article-content` no artigo). Se o site mudar, `mais-lidos.mjs` falha com mensagem clara e o job de segunda quebra — nada é publicado errado.
+- **Fonte das pautas**: a coleta depende do feed RSS do portal, e não do HTML das páginas. Até dez/2026 ela lia o bloco "Mais Lidos" da home, que sumiu no redesenho do site (as semanas de 21 e 28/12/2026 ficaram sem análises). O site novo não publica ranking de leitura: "Em destaque" e as seções por editoria seguem a data, e "Em alta" são indicadores. Se o feed falhar ou vier sem texto, `pautas.mjs` para com mensagem clara e nada é publicado errado.
 - **Workflows agendados** em repo sem atividade por 60 dias são desativados pelo GitHub; os commits semanais do bot mantêm o repo ativo, mas vale conferir em *Actions* se algum mês passar em branco.
 - **Login do Claude Code local**: o token OAuth da máquina expira de tempos em tempos; se `semana-local.sh` falhar com "Not logged in" ou "OAuth session expired", rode `claude` e `/login`. A rotina na nuvem não tem esse problema.
 - **Capa repetida**: a trava de `capas.mjs` só enxerga os posts da rotina (histórico e fila). Post feito à mão fora dela só entra na conta se tiver `posts/<slug>/brief.md` e for registrado em `historico.json → publicados` com esse slug.

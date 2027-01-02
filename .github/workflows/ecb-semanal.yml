@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       limite:
-        description: 'Quantos artigos do ranking virar post'
+        description: 'Quantos pautas do feed viram post'
         default: '3'
 
 permissions:

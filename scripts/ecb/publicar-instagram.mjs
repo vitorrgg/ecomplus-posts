@@ -9,7 +9,7 @@
 //   node scripts/ecb/publicar-instagram.mjs --slug <slug>  # um post específico
 //   node scripts/ecb/publicar-instagram.mjs --dry-run      # monta tudo, não chama a API
 //   node scripts/ecb/publicar-instagram.mjs --serie livro  # próximo pendente da série do livro
-//                                                          # (padrão: ecb, as análises dos mais lidos)
+//                                                          # (padrão: ecb, as análises de pautas do mercado)
 //
 // Variáveis de ambiente:
 //   IG_USER_ID        id da conta profissional do Instagram
