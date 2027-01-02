@@ -1,5 +1,5 @@
 # Publica o próximo carrossel da fila no Instagram (@ecomplus.io). Seg/qua/sex sai a
-# série ecb (os 3 posts dos mais lidos gerados na segunda de manhã) e quinta a série
+# série ecb (os 3 posts de análise gerados na segunda de manhã) e quinta a série
 # do livro (ecb/livro/), que em seguida sai também no Instagram pessoal @vitorrgg com a
 # legenda em primeira pessoa (publicar-vitorrgg.mjs). Logo depois de cada post, o texto
 # dele (posts/<slug>/linkedin.txt) sai no perfil pessoal do Vitor no LinkedIn; se o

@@ -1,4 +1,4 @@
-// Usa os artigos coletados por mais-lidos.mjs como pauta: pra cada um, pede à
+// Usa os artigos coletados por pautas.mjs como pauta: pra cada um, pede à
 // API da Claude (saída estruturada) uma análise original cruzando o tema com os
 // recursos da e-com.plus (ecb/recursos.md) — não é resumo do artigo e não cita
 // fonte nem autor. Escreve o brief do carrossel (posts/<slug>/brief.md) e a
@@ -87,7 +87,7 @@ export const ESQUEMA_JSON = zodOutputFormat(Saida).schema;
 export function validarSaida(obj) { return Saida.parse(obj); }
 
 function promptUsuario(artigo, livres) {
-  return `Pauta da semana (artigo na posição ${artigo.posicao} entre os mais lidos do mercado).
+  return `Pauta da semana (artigo recente do mercado).
 
 Título: ${artigo.titulo}
 Categoria: ${artigo.categoria ?? '—'}
@@ -230,7 +230,7 @@ function exemploFixo(artigo, livres) {
   return {
     slug: slugify(artigo.titulo, 30),
     slides: [
-      { tipo: 'capa', eyebrow: 'mais lido da semana', titulo: 'exemplo de\ncarrossel\ngerado', subtitulo: artigo.descricao.slice(0, 110), imagem: livres[0] },
+      { tipo: 'capa', eyebrow: 'análise da semana', titulo: 'exemplo de\ncarrossel\ngerado', subtitulo: artigo.descricao.slice(0, 110), imagem: livres[0] },
       { tipo: 'texto', titulo: null, paragrafos: ['Primeiro parágrafo de exemplo, com tamanho parecido com o que a API devolve num slide de texto normal.', 'Segundo parágrafo, um pouco mais curto, pra conferir o espaçamento.'], tema: 'escuro', imagem: null },
       { tipo: 'lista', titulo: 'Três pontos do artigo', itens: ['Item um da lista de exemplo', 'Item dois, um pouco mais comprido que o primeiro', 'Item três'], tema: 'claro', imagem: null },
       { tipo: 'texto', titulo: 'O que isso muda', paragrafos: ['Parágrafo com título em negrito acima, pra exercitar o outro layout de texto.'], tema: 'escuro', imagem: FOTOS[1] },
@@ -251,7 +251,7 @@ if (ehMain) {
   const semana = opts.semana ?? segundaDaSemana();
   const arq = join(root, 'ecb', 'semanas', `${semana}.json`);
   if (!existsSync(arq)) {
-    console.error(`Não achei ${arq} — rode antes: node scripts/ecb/mais-lidos.mjs`);
+    console.error(`Não achei ${arq} — rode antes: node scripts/ecb/pautas.mjs`);
     process.exit(1);
   }
   const coleta = lerJson(arq);

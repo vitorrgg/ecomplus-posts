@@ -1,4 +1,5 @@
-// Rotina semanal completa: coleta os mais lidos → gera os briefs → renderiza
+// Rotina semanal completa: coleta as pautas no feed do E-Commerce Brasil
+// (com a seleção automática de pautas.mjs) → gera os briefs → renderiza
 // os PNGs → converte em JPEG. Não publica: a publicação é o passo separado
 // (publicar-instagram.mjs), que roda em outros dias pra espaçar os posts.
 //
@@ -19,7 +20,7 @@ const roda = (script, ...a) => execFileSync(node, [join(root, 'scripts', ...scri
 console.log(`== Semana ${semana} ==`);
 const antes = new Set(lerFila().pendentes.map((p) => p.slug));
 
-roda(['ecb', 'mais-lidos.mjs'], '--limite', String(opts.limite ?? 3));
+roda(['ecb', 'pautas.mjs'], '--limite', String(opts.limite ?? 3));
 roda(['ecb', 'gerar-briefs.mjs'], '--semana', semana,
   ...(opts.exemplo ? ['--exemplo'] : []), ...(opts.via ? ['--via', opts.via] : []));
 
